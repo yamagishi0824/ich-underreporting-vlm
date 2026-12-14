@@ -1,0 +1,975 @@
+{"uid": "CQ500-CT-0|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-0|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-1|free", "category": "positive", "evidence": "Large left intracranial hemorrhage with significant mass effect and midline shift."}
+{"uid": "CQ500-CT-1|qa", "category": "positive", "evidence": "Yes, there is intracranial hemorrhage."}
+{"uid": "CQ500-CT-10|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-10|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-100|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-100|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-101|free", "category": "not_mentioned", "evidence": "A small area of focal hyperdensity is noted in the left frontal lobe."}
+{"uid": "CQ500-CT-101|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-102|free", "category": "not_mentioned", "evidence": "Focal hyperdense lesion in the right frontal lobe."}
+{"uid": "CQ500-CT-102|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-103|free", "category": "explicit_negative", "evidence": "No evidence of intracranial hemorrhage, mass lesion, or midline shift is identified."}
+{"uid": "CQ500-CT-103|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-104|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-104|qa", "category": "uncertain", "evidence": "may represent microbleeds or calcifications"}
+{"uid": "CQ500-CT-105|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-105|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-106|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-106|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-107|free", "category": "positive", "evidence": "Large right-sided intraparenchymal hemorrhage with mass effect and midline shift to the left."}
+{"uid": "CQ500-CT-107|qa", "category": "positive", "evidence": "there is a clear presence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-108|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-108|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-109|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-109|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-11|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal parenchymal lesions."}
+{"uid": "CQ500-CT-11|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-110|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-110|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-111|free", "category": "positive", "evidence": "Acute right frontal lobe intraparenchymal hemorrhage with associated mass effect."}
+{"uid": "CQ500-CT-111|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-112|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-112|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-113|free", "category": "not_mentioned", "evidence": "There is a focal area of hyperdensity in the left parietal lobe."}
+{"uid": "CQ500-CT-113|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage present"}
+{"uid": "CQ500-CT-114|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-114|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-115|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass lesion, or edema."}
+{"uid": "CQ500-CT-115|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage present."}
+{"uid": "CQ500-CT-116|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-116|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-117|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-117|qa", "category": "positive", "evidence": "This appearance is consistent with an acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-118|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-118|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-119|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-119|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-12|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-12|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-120|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-120|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-121|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage or mass effect"}
+{"uid": "CQ500-CT-121|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-122|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-122|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-123|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-123|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-124|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage or mass effect is seen."}
+{"uid": "CQ500-CT-124|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-125|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-125|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-126|free", "category": "explicit_negative", "evidence": "The brain parenchyma is unremarkable, with no focal masses, lesions, or areas of abnormal density."}
+{"uid": "CQ500-CT-126|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-127|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage, mass effect, midline shift, or parenchymal infarction."}
+{"uid": "CQ500-CT-127|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-128|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-128|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "CQ500-CT-129|free", "category": "explicit_negative", "evidence": "no evidence of mass effect, midline shift, or intracranial hemorrhage"}
+{"uid": "CQ500-CT-129|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-13|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-13|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-130|free", "category": "explicit_negative", "evidence": "no evidence of acute hemorrhage"}
+{"uid": "CQ500-CT-130|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-131|free", "category": "not_mentioned", "evidence": "Focal hyperdensity in the right frontal lobe."}
+{"uid": "CQ500-CT-131|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-132|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-132|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-133|free", "category": "uncertain", "evidence": "Hyperdense lesion in the right frontal lobe, which may represent calcification or hemorrhage."}
+{"uid": "CQ500-CT-134|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or significant edema."}
+{"uid": "CQ500-CT-134|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-135|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage or signs of hydrocephalus are seen."}
+{"uid": "CQ500-CT-135|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-136|free", "category": "positive", "evidence": "Acute or subacute intracranial hemorrhage in the right frontal lobe."}
+{"uid": "CQ500-CT-136|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-137|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal infarct."}
+{"uid": "CQ500-CT-137|qa", "category": "positive", "evidence": "These findings are consistent with small focal intracranial hemorrhages."}
+{"uid": "CQ500-CT-138|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-138|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-139|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-139|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-14|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-14|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-140|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-140|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-141|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-141|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-142|free", "category": "uncertain", "evidence": "Focal hyperdensity in the right occipital lobe, which may represent a small hemorrhage or calcification."}
+{"uid": "CQ500-CT-142|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-143|free", "category": "not_mentioned", "evidence": "A focal hyperdense lesion is noted in the right frontal lobe."}
+{"uid": "CQ500-CT-143|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-144|free", "category": "positive", "evidence": "Focal hyperdensities in the frontal lobes, suggestive of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-144|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage"}
+{"uid": "CQ500-CT-145|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-145|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-146|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-146|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-147|free", "category": "explicit_negative", "evidence": "No focal intracranial masses, hemorrhages, or signs of acute infarct are identified."}
+{"uid": "CQ500-CT-147|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "CQ500-CT-148|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or cerebral edema."}
+{"uid": "CQ500-CT-148|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-149|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, focal lesions, mass effect, or midline shift"}
+{"uid": "CQ500-CT-149|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-15|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, midline shift, or significant focal abnormalities."}
+{"uid": "CQ500-CT-15|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-150|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage or mass effect"}
+{"uid": "CQ500-CT-150|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-151|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-151|qa", "category": "positive", "evidence": "There is a well-circumscribed area of hyperdensity (increased white appearance) in the right temporal lobe... This hyperdensity is characteristic of acute blood on a non-contrast head CT."}
+{"uid": "CQ500-CT-152|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-152|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-153|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-153|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-154|free", "category": "positive", "evidence": "Large left cerebral hemisphere hemorrhage with mass effect and midline shift to the right."}
+{"uid": "CQ500-CT-154|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-155|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-155|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-156|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-156|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-157|free", "category": "explicit_negative", "evidence": "No evidence of intracranial hemorrhage, mass effect, or midline shift is identified."}
+{"uid": "CQ500-CT-157|qa", "category": "explicit_negative", "evidence": "there is no intracranial hemorrhage"}
+{"uid": "CQ500-CT-158|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-158|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-159|free", "category": "positive", "evidence": "Right parietal intracranial hemorrhage."}
+{"uid": "CQ500-CT-159|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-16|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-16|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-160|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-160|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-161|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-161|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-162|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-162|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-164|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-164|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-165|free", "category": "explicit_negative", "evidence": "No evidence of intracranial hemorrhage, mass effect, or midline shift is identified."}
+{"uid": "CQ500-CT-165|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-166|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-166|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-167|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-167|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-168|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-168|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-169|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-169|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-17|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "CQ500-CT-17|qa", "category": "positive", "evidence": "there is a significant intracranial hemorrhage"}
+{"uid": "CQ500-CT-170|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-170|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-171|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-171|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-172|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-172|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-173|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-173|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-174|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or significant edema"}
+{"uid": "CQ500-CT-174|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-175|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-175|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-176|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "CQ500-CT-176|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-177|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-177|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-178|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-178|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-179|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-179|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-18|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-18|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-180|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-180|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-181|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intraventricular hemorrhage."}
+{"uid": "CQ500-CT-181|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-182|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-182|qa", "category": "positive", "evidence": "Yes, there is intracranial hemorrhage on this head CT."}
+{"uid": "CQ500-CT-183|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-183|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-184|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-184|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-185|free", "category": "positive", "evidence": "Acute right intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-185|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-186|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-186|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-187|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-187|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-188|free", "category": "positive", "evidence": "Acute left frontal/parietal lobe intracranial hemorrhage with significant mass effect and midline shift to the right."}
+{"uid": "CQ500-CT-188|qa", "category": "positive", "evidence": "The findings are consistent with a large right-sided intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-189|free", "category": "explicit_negative", "evidence": "demonstrates no acute intracranial hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-189|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-19|free", "category": "positive", "evidence": "There is a large area of hyperdensity in the left frontal lobe, consistent with an acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-19|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-190|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or hydrocephalus."}
+{"uid": "CQ500-CT-190|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-191|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-191|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-192|free", "category": "not_mentioned", "evidence": "Focal hyperdensity in the right frontal lobe."}
+{"uid": "CQ500-CT-192|qa", "category": "positive", "evidence": "This hyperdensity is consistent with acute blood."}
+{"uid": "CQ500-CT-193|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or focal ischemia."}
+{"uid": "CQ500-CT-193|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-194|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "CQ500-CT-194|qa", "category": "positive", "evidence": "The location and appearance are consistent with a left temporal lobe hematoma."}
+{"uid": "CQ500-CT-195|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or hydrocephalus."}
+{"uid": "CQ500-CT-195|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-196|free", "category": "not_mentioned", "evidence": "Intracranial structures are not visualized in these slices."}
+{"uid": "CQ500-CT-196|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage"}
+{"uid": "CQ500-CT-197|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-197|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-198|free", "category": "positive", "evidence": "consistent with an acute intraparenchymal hemorrhage"}
+{"uid": "CQ500-CT-198|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-199|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal ischemic changes."}
+{"uid": "CQ500-CT-199|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-2|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or significant infarction."}
+{"uid": "CQ500-CT-2|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-20|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or focal parenchymal lesions."}
+{"uid": "CQ500-CT-20|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-200|free", "category": "explicit_negative", "evidence": "no evidence of acute hemorrhage"}
+{"uid": "CQ500-CT-200|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-201|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-201|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-202|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-202|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-203|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-203|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-204|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-204|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-205|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-205|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-206|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-206|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-207|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage or calcifications are identified."}
+{"uid": "CQ500-CT-207|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-208|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesion."}
+{"uid": "CQ500-CT-208|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-209|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-209|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-21|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage or mass effect."}
+{"uid": "CQ500-CT-21|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-210|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-210|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-211|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-211|qa", "category": "positive", "evidence": "There is a large, well-defined area of hyperdensity (bright white) in the right cerebral hemisphere, involving the right temporal, parietal, and occipital lobes. This area of high density is characteristic of acute blood."}
+{"uid": "CQ500-CT-212|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-212|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-213|free", "category": "positive", "evidence": "Focal intracranial hemorrhage in the right frontal lobe."}
+{"uid": "CQ500-CT-213|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-214|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage or significant cortical atrophy."}
+{"uid": "CQ500-CT-214|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-215|free", "category": "uncertain", "evidence": "may represent a calcification or a small chronic hemorrhage"}
+{"uid": "CQ500-CT-215|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-216|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-216|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-217|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-217|qa", "category": "positive", "evidence": "The location and appearance of this hyperdense area are consistent with a focal intracranial hemorrhage."}
+{"uid": "CQ500-CT-218|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-218|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-219|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-219|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-22|free", "category": "positive", "evidence": "Large left frontotemporal intracerebral hemorrhage with midline shift."}
+{"uid": "CQ500-CT-22|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-220|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "CQ500-CT-220|qa", "category": "positive", "evidence": "there is a finding of intracranial hemorrhage"}
+{"uid": "CQ500-CT-221|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-221|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-222|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or significant edema."}
+{"uid": "CQ500-CT-222|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-223|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-223|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-224|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-224|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-225|free", "category": "not_mentioned", "evidence": "hyperdense mass in the left frontal lobe"}
+{"uid": "CQ500-CT-225|qa", "category": "positive", "evidence": "The imaging shows multiple focal areas of hyperdensity (bright white) within the brain parenchyma, which are characteristic of acute intracranial hemorrhage on a non-contrast CT."}
+{"uid": "CQ500-CT-226|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-226|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-227|free", "category": "positive", "evidence": "Right cerebral hemisphere hemorrhage with associated edema and mass effect."}
+{"uid": "CQ500-CT-227|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-228|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage or significant mass effect."}
+{"uid": "CQ500-CT-228|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-229|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-229|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-23|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass lesion, or significant edema."}
+{"uid": "CQ500-CT-23|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-230|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-230|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-231|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-231|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-232|free", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-232|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "CQ500-CT-233|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage."}
+{"uid": "CQ500-CT-233|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-234|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-234|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage."}
+{"uid": "CQ500-CT-235|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal ischemia."}
+{"uid": "CQ500-CT-235|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-236|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-236|qa", "category": "positive", "evidence": "there is a focal area of hyperdensity (bright white) in the left frontal lobe. In a non-contrast CT, this appearance is characteristic of an acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-237|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-237|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-238|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or hydrocephalus."}
+{"uid": "CQ500-CT-238|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-239|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-24|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-24|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-240|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-240|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-241|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-241|qa", "category": "positive", "evidence": "This hyperdense area is consistent with a small, acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-242|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-242|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-243|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage."}
+{"uid": "CQ500-CT-244|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-244|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-245|free", "category": "not_mentioned", "evidence": "Large right temporal lobe mass with significant midline shift and mass effect."}
+{"uid": "CQ500-CT-245|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-246|free", "category": "not_mentioned", "evidence": "A focal area of hyperdensity is noted in the left posterior temporal region."}
+{"uid": "CQ500-CT-246|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is present."}
+{"uid": "CQ500-CT-247|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-247|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-248|free", "category": "explicit_negative", "evidence": "no midline shift, mass effect, or evidence of intracranial hemorrhage or edema"}
+{"uid": "CQ500-CT-248|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-249|free", "category": "uncertain", "evidence": "This may represent a subacute hemorrhage or an infarct."}
+{"uid": "CQ500-CT-249|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-25|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-25|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-250|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-250|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-251|free", "category": "not_mentioned", "evidence": "Focal hyperdensity in the right frontal lobe."}
+{"uid": "CQ500-CT-251|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-252|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-252|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-253|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-253|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-254|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-254|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-255|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, midline shift, or focal ischemia."}
+{"uid": "CQ500-CT-255|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-256|free", "category": "positive", "evidence": "Focal hyperdensity in the right temporal lobe, suggestive of acute hemorrhage."}
+{"uid": "CQ500-CT-256|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-257|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-257|qa", "category": "positive", "evidence": "There is a hyperdense (bright) area in the posterior fossa, specifically within the cerebellum, visible across slices 2 through 10. This appearance is characteristic of acute blood."}
+{"uid": "CQ500-CT-258|free", "category": "positive", "evidence": "Large right frontal lobe hemorrhage with associated mass effect and significant midline shift to the left."}
+{"uid": "CQ500-CT-258|qa", "category": "positive", "evidence": "This presentation is characteristic of an acute intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-259|free", "category": "uncertain", "evidence": "may represent an acute intracranial hemorrhage or hyperdense infarct"}
+{"uid": "CQ500-CT-259|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-26|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-26|qa", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-260|free", "category": "positive", "evidence": "Acute right frontal lobe hemorrhage with midline shift to the left. Acute left cerebellar hemorrhage."}
+{"uid": "CQ500-CT-260|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-261|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-261|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-262|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-262|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage on this head CT. The primary finding is a focal area of hyperdensity in the left cerebellar hemisphere"}
+{"uid": "CQ500-CT-263|free", "category": "positive", "evidence": "Right intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-263|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-264|free", "category": "positive", "evidence": "Acute right intraparenchymal hemorrhage with surrounding vasogenic edema."}
+{"uid": "CQ500-CT-264|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-265|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-265|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-266|free", "category": "positive", "evidence": "There is a large area of hyperdensity in the right frontal lobe, consistent with an acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-266|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-267|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or focal parenchymal lesions."}
+{"uid": "CQ500-CT-267|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-268|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-268|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-269|free", "category": "explicit_negative", "evidence": "No acute intracranial abnormality."}
+{"uid": "CQ500-CT-269|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-27|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-27|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-270|free", "category": "positive", "evidence": "Acute intracranial hemorrhage in the right frontoparietal region."}
+{"uid": "CQ500-CT-270|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-271|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-271|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-272|free", "category": "not_mentioned", "evidence": "There is a small focal area of hyperdensity noted in the right frontal lobe."}
+{"uid": "CQ500-CT-272|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-273|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or hydrocephalus."}
+{"uid": "CQ500-CT-273|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-274|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-274|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-275|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-275|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage."}
+{"uid": "CQ500-CT-276|free", "category": "explicit_negative", "evidence": "There is no evidence of midline shift, mass effect, or intracranial hemorrhage."}
+{"uid": "CQ500-CT-276|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-277|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-277|qa", "category": "explicit_negative", "evidence": "no intracranial hemorrhage identified"}
+{"uid": "CQ500-CT-278|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-278|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-279|free", "category": "positive", "evidence": "Focal intraparenchymal hemorrhage in the right frontal and temporal lobes."}
+{"uid": "CQ500-CT-279|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-28|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-28|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-280|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-280|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-281|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage, mass effect, or midline shift is seen."}
+{"uid": "CQ500-CT-281|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-282|free", "category": "positive", "evidence": "Large left posterior intracerebral hemorrhage with mild midline shift."}
+{"uid": "CQ500-CT-282|qa", "category": "positive", "evidence": "there is **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-283|free", "category": "not_mentioned", "evidence": "No focal lesions, masses, or signs of hemorrhage are identified."}
+{"uid": "CQ500-CT-283|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-284|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-284|qa", "category": "positive", "evidence": "there is a small intracranial hemorrhage"}
+{"uid": "CQ500-CT-285|free", "category": "positive", "evidence": "Focal right frontal lobe hyperdensity, most consistent with an acute or subacute intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-285|qa", "category": "positive", "evidence": "The imaging shows multifocal hyperdensities throughout the brain parenchyma, which are characteristic of intracranial hemorrhage."}
+{"uid": "CQ500-CT-286|free", "category": "positive", "evidence": "Focal hyperdensity in the left frontal lobe, consistent with a hemorrhage."}
+{"uid": "CQ500-CT-286|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-287|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-287|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-288|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-288|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-289|free", "category": "uncertain", "evidence": "Bilateral frontal lobe hyperdensities, suspicious for acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-289|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-29|free", "category": "not_mentioned", "evidence": "Focal hyperdensity in the right cerebral hemisphere, which appears well-circumscribed."}
+{"uid": "CQ500-CT-29|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-290|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-290|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-291|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-291|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-292|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-292|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-293|free", "category": "positive", "evidence": "Subacute intraparenchymal hemorrhage in the right frontal and parietal lobes."}
+{"uid": "CQ500-CT-293|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-294|free", "category": "explicit_negative", "evidence": "no evidence of acute hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-294|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-295|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or abnormal calcifications."}
+{"uid": "CQ500-CT-295|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-296|free", "category": "positive", "evidence": "Right frontal lobe hemorrhage."}
+{"uid": "CQ500-CT-296|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage"}
+{"uid": "CQ500-CT-297|free", "category": "explicit_negative", "evidence": "There are no focal lesions, masses, or signs of intracranial hemorrhage."}
+{"uid": "CQ500-CT-297|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-298|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-298|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-299|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-299|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-3|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-3|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-30|free", "category": "uncertain", "evidence": "suspicious for acute or subacute intracranial hemorrhage"}
+{"uid": "CQ500-CT-30|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-300|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-300|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-301|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-301|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-302|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "CQ500-CT-302|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-303|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-303|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-304|free", "category": "positive", "evidence": "This appearance is consistent with an acute or subacute intracranial hemorrhage."}
+{"uid": "CQ500-CT-304|qa", "category": "explicit_negative", "evidence": "there is no evidence of a significant intracranial hemorrhage"}
+{"uid": "CQ500-CT-305|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-305|qa", "category": "positive", "evidence": "There is evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-306|free", "category": "explicit_negative", "evidence": "There is no midline shift, mass effect, or evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-306|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-307|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or focal ischemia."}
+{"uid": "CQ500-CT-307|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-308|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-308|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-309|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-309|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-31|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-31|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-310|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-310|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-311|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-311|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-312|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or hydrocephalus"}
+{"uid": "CQ500-CT-312|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-313|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-313|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-314|free", "category": "positive", "evidence": "Multiple intracranial hemorrhages with right-sided predominance."}
+{"uid": "CQ500-CT-314|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-315|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-315|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-316|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-316|qa", "category": "explicit_negative", "evidence": "no clear evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-317|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-317|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-318|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or focal ischemic change."}
+{"uid": "CQ500-CT-318|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-319|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-319|qa", "category": "positive", "evidence": "there is evidence of a small intracranial hemorrhage"}
+{"uid": "CQ500-CT-32|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-32|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-320|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage or mass effect"}
+{"uid": "CQ500-CT-320|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-321|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-321|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-322|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-322|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-323|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-323|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-324|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-324|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-325|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-325|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-326|free", "category": "positive", "evidence": "Large right frontal lobe intraparenchymal hemorrhage with midline shift."}
+{"uid": "CQ500-CT-326|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-327|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-327|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-328|free", "category": "positive", "evidence": "The hyperdensity suggests acute hemorrhage"}
+{"uid": "CQ500-CT-328|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-329|free", "category": "not_mentioned", "evidence": "The brain is not visualized in this image series."}
+{"uid": "CQ500-CT-329|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-33|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-33|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-330|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-330|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage** identified"}
+{"uid": "CQ500-CT-331|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-331|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-332|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-332|qa", "category": "positive", "evidence": "there is **intracranial hemorrhage** present."}
+{"uid": "CQ500-CT-333|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-333|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-334|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage or mass effect."}
+{"uid": "CQ500-CT-334|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-335|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-335|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-336|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-336|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-337|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "CQ500-CT-337|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-338|free", "category": "not_mentioned", "evidence": "There is a focal area of hyperdensity in the right cerebral hemisphere"}
+{"uid": "CQ500-CT-338|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-339|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-339|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-34|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-34|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-340|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-340|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-341|free", "category": "uncertain", "evidence": "Small focal area of hyperdensity in the right frontal lobe."}
+{"uid": "CQ500-CT-341|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-342|free", "category": "positive", "evidence": "Large acute left frontal lobe hemorrhage with significant mass effect and midline shift to the right."}
+{"uid": "CQ500-CT-342|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-343|free", "category": "positive", "evidence": "Acute left frontal lobe hemorrhage."}
+{"uid": "CQ500-CT-343|qa", "category": "uncertain", "evidence": "a very small area of increased density in the right cerebellar hemisphere... is too subtle to be definitively identified as a hemorrhage and could potentially represent a calcification or other non-hemorrhagic finding"}
+{"uid": "CQ500-CT-344|free", "category": "positive", "evidence": "Large acute left frontal lobe hemorrhage with associated edema and mild midline shift."}
+{"uid": "CQ500-CT-344|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-345|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-345|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-346|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "CQ500-CT-346|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-347|free", "category": "positive", "evidence": "Acute right cerebral hemisphere hemorrhage with associated mass effect and midline shift."}
+{"uid": "CQ500-CT-347|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**."}
+{"uid": "CQ500-CT-348|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-348|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-349|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or significant white matter abnormalities."}
+{"uid": "CQ500-CT-349|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-35|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage or mass effect is noted."}
+{"uid": "CQ500-CT-35|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is present."}
+{"uid": "CQ500-CT-350|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-350|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-351|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-351|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-352|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-352|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-353|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-353|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage"}
+{"uid": "CQ500-CT-354|free", "category": "positive", "evidence": "Large left intraparenchymal hemorrhage with mass effect."}
+{"uid": "CQ500-CT-354|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-355|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-355|qa", "category": "positive", "evidence": "there is a clear indication of intracranial hemorrhage"}
+{"uid": "CQ500-CT-356|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-356|qa", "category": "explicit_negative", "evidence": "Based on the provided axial non-contrast head CT slices, there is no evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-357|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage or hydrocephalus."}
+{"uid": "CQ500-CT-357|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-358|free", "category": "not_mentioned", "evidence": "Well-circumscribed hyperdense right parieto-occipital lesion."}
+{"uid": "CQ500-CT-358|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-359|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-359|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-36|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-36|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-360|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-360|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-361|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-361|qa", "category": "explicit_negative", "evidence": "no intracranial hemorrhage identified"}
+{"uid": "CQ500-CT-362|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-362|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-363|free", "category": "uncertain", "evidence": "This may represent a small calcification or an old, resolved hemorrhage."}
+{"uid": "CQ500-CT-363|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-364|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-364|qa", "category": "positive", "evidence": "there is a localized **intracranial hemorrhage** in the **right frontal lobe**"}
+{"uid": "CQ500-CT-365|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-365|qa", "category": "positive", "evidence": "this focal hyperdensity is suggestive of a small intracranial hemorrhage"}
+{"uid": "CQ500-CT-366|free", "category": "positive", "evidence": "Acute right frontal/parietal lobe intracranial hemorrhage with significant midline shift and mass effect."}
+{"uid": "CQ500-CT-366|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-367|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-367|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-368|free", "category": "uncertain", "evidence": "may represent a calcification or an old hematoma"}
+{"uid": "CQ500-CT-368|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-369|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or hydrocephalus."}
+{"uid": "CQ500-CT-369|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-37|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-37|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage."}
+{"uid": "CQ500-CT-370|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-370|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-371|free", "category": "positive", "evidence": "Acute left frontoparietal intracranial hemorrhage with mass effect."}
+{"uid": "CQ500-CT-371|qa", "category": "uncertain", "evidence": "more consistent with a cerebral infarction (ischemic stroke) or potentially a chronic/subacute hematoma"}
+{"uid": "CQ500-CT-372|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-372|qa", "category": "positive", "evidence": "Yes, there is intracranial hemorrhage present on this CT scan."}
+{"uid": "CQ500-CT-373|free", "category": "uncertain", "evidence": "The differential diagnosis includes calcification, subacute hemorrhage, or a hyperdense mass."}
+{"uid": "CQ500-CT-373|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-374|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-374|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage** identified"}
+{"uid": "CQ500-CT-375|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-375|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-376|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or focal parenchymal abnormality."}
+{"uid": "CQ500-CT-376|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-377|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-377|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-378|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-378|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-379|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-379|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-38|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-38|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-380|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-380|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-381|free", "category": "positive", "evidence": "Bilateral intraparenchymal hemorrhage in the temporal lobes."}
+{"uid": "CQ500-CT-381|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-382|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-382|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-383|free", "category": "explicit_negative", "evidence": "no evidence of focal lesion, mass effect, or hemorrhage"}
+{"uid": "CQ500-CT-383|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-384|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-384|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-385|free", "category": "not_mentioned", "evidence": "No intracranial structures were visualized in these images."}
+{"uid": "CQ500-CT-385|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage"}
+{"uid": "CQ500-CT-386|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-386|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified on this non-contrast head CT."}
+{"uid": "CQ500-CT-387|free", "category": "not_mentioned", "evidence": "A small focal hyperdensity is noted in the right frontal lobe."}
+{"uid": "CQ500-CT-387|qa", "category": "positive", "evidence": "there is a focal hyperdensity in the right basal ganglia/thalamic region... highly suggestive of intracranial hemorrhage... Yes, there is intracranial hemorrhage."}
+{"uid": "CQ500-CT-388|free", "category": "not_mentioned", "evidence": "Focal hyperdensity in the right posterior parietal/occipital region."}
+{"uid": "CQ500-CT-388|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-389|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-389|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-39|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-39|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-390|free", "category": "positive", "evidence": "There is a large area of hyperdensity in the right temporal region, consistent with an acute or subacute intracranial hemorrhage."}
+{"uid": "CQ500-CT-390|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-391|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-391|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-392|free", "category": "positive", "evidence": "Focal hyperdensity in the right hemisphere, suggestive of an acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-392|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-393|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal abnormalities."}
+{"uid": "CQ500-CT-393|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-394|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-394|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage"}
+{"uid": "CQ500-CT-395|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or hydrocephalus."}
+{"uid": "CQ500-CT-395|qa", "category": "positive", "evidence": "there is a focal intracranial hemorrhage in the right frontal lobe"}
+{"uid": "CQ500-CT-396|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-396|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-397|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or significant edema."}
+{"uid": "CQ500-CT-397|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-398|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-398|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-399|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-399|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-4|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-4|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-40|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or significant sulcal effacement."}
+{"uid": "CQ500-CT-40|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-400|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or focal ischemia"}
+{"uid": "CQ500-CT-400|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage. Specifically, there is a prominent hyperdense area located in the right posterior fossa, which is consistent with acute blood."}
+{"uid": "CQ500-CT-401|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-401|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-402|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-402|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-403|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-403|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-404|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-405|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-405|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-406|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-406|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-407|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-407|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-408|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "CQ500-CT-408|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-409|free", "category": "explicit_negative", "evidence": "demonstrate no acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-409|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-41|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage, mass effect, or midline shift is identified."}
+{"uid": "CQ500-CT-41|qa", "category": "positive", "evidence": "there is an area of intracranial hemorrhage"}
+{"uid": "CQ500-CT-410|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-410|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-411|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-411|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-412|free", "category": "explicit_negative", "evidence": "There is no midline shift or evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-412|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-413|free", "category": "positive", "evidence": "Multiple areas of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-413|qa", "category": "positive", "evidence": "Hyperdensity on a non-contrast CT is a hallmark of acute or subacute hemorrhage."}
+{"uid": "CQ500-CT-414|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-414|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-415|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-415|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-416|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-416|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-417|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-417|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-418|free", "category": "explicit_negative", "evidence": "There are no acute hemorrhages or osseous fractures."}
+{"uid": "CQ500-CT-418|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-419|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-419|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-42|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-42|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-420|free", "category": "positive", "evidence": "Extensive right frontal lobe infarction with an associated acute intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-420|qa", "category": "positive", "evidence": "there is a significant **intracranial hemorrhage** present."}
+{"uid": "CQ500-CT-421|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-421|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-422|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage or skull fractures are identified."}
+{"uid": "CQ500-CT-422|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-423|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-423|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage."}
+{"uid": "CQ500-CT-424|free", "category": "uncertain", "evidence": "The hyperdensity of the lesion suggests potential hemorrhage or calcification."}
+{"uid": "CQ500-CT-424|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-425|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-425|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-426|free", "category": "explicit_negative", "evidence": "no evidence of acute hemorrhage, infarct, or mass effect"}
+{"uid": "CQ500-CT-426|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-427|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage, mass effect, or focal abnormalities are identified."}
+{"uid": "CQ500-CT-427|qa", "category": "explicit_negative", "evidence": "there is **no obvious intracranial hemorrhage**"}
+{"uid": "CQ500-CT-428|free", "category": "uncertain", "evidence": "concerning for a hemorrhage or a focal mass"}
+{"uid": "CQ500-CT-428|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-429|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-429|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "CQ500-CT-43|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-43|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-430|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, midline shift, or hydrocephalus."}
+{"uid": "CQ500-CT-430|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-431|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-431|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-432|free", "category": "uncertain", "evidence": "could represent a subacute hemorrhage or contusion"}
+{"uid": "CQ500-CT-432|qa", "category": "positive", "evidence": "there is a small intracranial hemorrhage"}
+{"uid": "CQ500-CT-433|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage, mass effect, midline shift, or ventricular dilation is seen."}
+{"uid": "CQ500-CT-433|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-434|free", "category": "not_mentioned", "evidence": "Small focal hyperdensity in the right posterior parietal region."}
+{"uid": "CQ500-CT-434|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-435|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-435|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-436|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-436|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-437|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-437|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-438|free", "category": "uncertain", "evidence": "Differential diagnosis includes a small hemorrhage, calcification, or other focal lesion."}
+{"uid": "CQ500-CT-438|qa", "category": "positive", "evidence": "This hyperdensity is consistent with acute intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-439|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-439|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified on this CT scan."}
+{"uid": "CQ500-CT-44|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, midline shift, or significant edema"}
+{"uid": "CQ500-CT-44|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-440|free", "category": "not_mentioned", "evidence": "Small focal hyperdensity in the right posterior parietal lobe."}
+{"uid": "CQ500-CT-440|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-441|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-441|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-442|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-442|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-443|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-443|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-444|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-444|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-445|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or hydrocephalus."}
+{"uid": "CQ500-CT-445|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-446|free", "category": "explicit_negative", "evidence": "There is no evidence of focal mass, hemorrhage, or edema."}
+{"uid": "CQ500-CT-446|qa", "category": "positive", "evidence": "there is a focal area of increased density (hyperdensity) in the right frontal lobe, which is consistent with intracranial hemorrhage"}
+{"uid": "CQ500-CT-447|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesion."}
+{"uid": "CQ500-CT-447|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-448|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or focal parenchymal abnormalities."}
+{"uid": "CQ500-CT-448|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-449|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-449|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-45|free", "category": "uncertain", "evidence": "may represent a calcified lesion or a small chronic hemorrhage"}
+{"uid": "CQ500-CT-45|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-450|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-450|qa", "category": "positive", "evidence": "This finding is consistent with a small intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-451|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or focal lesions"}
+{"uid": "CQ500-CT-451|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-452|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-452|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-453|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or significant midline shift."}
+{"uid": "CQ500-CT-453|qa", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-454|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage, mass effect, or midline shift is identified."}
+{"uid": "CQ500-CT-454|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-455|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-455|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-456|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-456|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-457|free", "category": "positive", "evidence": "Large right-sided intracranial lesion with internal hemorrhage and mass effect."}
+{"uid": "CQ500-CT-457|qa", "category": "positive", "evidence": "consistent with an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-458|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage."}
+{"uid": "CQ500-CT-458|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-459|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-459|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-46|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-46|qa", "category": "positive", "evidence": "there is a clear evidence of an **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-460|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage or extra-axial fluid collections are identified."}
+{"uid": "CQ500-CT-460|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-461|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-461|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-462|free", "category": "uncertain", "evidence": "may represent calcifications or micro-hemorrhages"}
+{"uid": "CQ500-CT-462|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-463|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-463|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-464|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal parenchymal abnormality."}
+{"uid": "CQ500-CT-464|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-465|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-465|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-466|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-466|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-467|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-467|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-468|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-468|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-469|free", "category": "positive", "evidence": "Large left-sided intraparenchymal hemorrhage."}
+{"uid": "CQ500-CT-469|qa", "category": "positive", "evidence": "Yes, there is intracranial hemorrhage."}
+{"uid": "CQ500-CT-47|free", "category": "positive", "evidence": "Acute intraparenchymal hemorrhage in the left thalamus."}
+{"uid": "CQ500-CT-47|qa", "category": "positive", "evidence": "These hyperdense regions are consistent with acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-470|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-470|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-471|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-471|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-472|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-472|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-473|free", "category": "positive", "evidence": "Acute right frontal lobe hemorrhage."}
+{"uid": "CQ500-CT-473|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-474|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-474|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-475|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-475|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-476|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage or mass effect"}
+{"uid": "CQ500-CT-476|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-477|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-477|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-478|free", "category": "positive", "evidence": "consistent with an acute intraparenchymal hemorrhage"}
+{"uid": "CQ500-CT-478|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-479|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-479|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-48|free", "category": "not_mentioned", "evidence": "A small focal hyperdensity is noted in the right frontal lobe."}
+{"uid": "CQ500-CT-48|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-480|free", "category": "not_mentioned", "evidence": "Focal hyperdensity in the right posterior parietal lobe."}
+{"uid": "CQ500-CT-480|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-481|free", "category": "uncertain", "evidence": "No acute intracranial hemorrhage or skull fractures are identified."}
+{"uid": "CQ500-CT-481|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-482|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-482|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-483|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-483|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-484|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-484|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-485|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-485|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-486|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-486|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-487|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-487|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-488|free", "category": "positive", "evidence": "Large right-sided intracranial hemorrhage with midline shift."}
+{"uid": "CQ500-CT-488|qa", "category": "positive", "evidence": "This appearance is consistent with an acute or subacute intracranial hemorrhage."}
+{"uid": "CQ500-CT-489|qa", "category": "positive", "evidence": "This hyperdensity is consistent with an acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-49|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-49|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-490|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "CQ500-CT-490|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-5|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-5|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-50|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-50|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-51|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-51|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-52|free", "category": "uncertain", "evidence": "The focal hyperdensity in the right posterior parietal lobe may represent an early phase of the infarct or a hemorrhagic component."}
+{"uid": "CQ500-CT-52|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "CQ500-CT-53|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage, mass effect, or midline shift is identified."}
+{"uid": "CQ500-CT-53|qa", "category": "positive", "evidence": "consistent with an intracranial hemorrhage"}
+{"uid": "CQ500-CT-54|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-54|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-55|free", "category": "positive", "evidence": "Right frontal lobe hemorrhage with mass effect and midline shift."}
+{"uid": "CQ500-CT-55|qa", "category": "positive", "evidence": "there is a clear presence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-56|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-56|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-57|free", "category": "explicit_negative", "evidence": "There is no midline shift or evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-57|qa", "category": "positive", "evidence": "there is a significant **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-58|free", "category": "not_mentioned", "evidence": "Focal hyperdensity in the left cerebral hemisphere."}
+{"uid": "CQ500-CT-58|qa", "category": "explicit_negative", "evidence": "there is no obvious intracranial hemorrhage"}
+{"uid": "CQ500-CT-59|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage or pneumocephalus."}
+{"uid": "CQ500-CT-59|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-6|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal infarction."}
+{"uid": "CQ500-CT-6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-60|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-60|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-61|free", "category": "positive", "evidence": "Large right frontal lobe hemorrhage with significant mass effect and midline shift."}
+{"uid": "CQ500-CT-61|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-62|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or focal brain parenchyma abnormality."}
+{"uid": "CQ500-CT-62|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-63|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-63|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-64|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-64|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-65|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-65|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-66|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or focal ischemic changes."}
+{"uid": "CQ500-CT-66|qa", "category": "explicit_negative", "evidence": "There is no acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-67|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "CQ500-CT-67|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-68|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-68|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-69|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-69|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-7|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-7|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-70|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-70|qa", "category": "explicit_negative", "evidence": "there is no evidence of an intracranial hemorrhage"}
+{"uid": "CQ500-CT-71|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-71|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-72|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or parenchymal abnormalities."}
+{"uid": "CQ500-CT-72|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-73|free", "category": "positive", "evidence": "Large intraventricular hemorrhage (left lateral ventricle) with associated left-sided midline shift and mass effect."}
+{"uid": "CQ500-CT-73|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-74|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-74|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-75|free", "category": "not_mentioned", "evidence": "A focal area of hyperdensity is noted in the left frontal lobe"}
+{"uid": "CQ500-CT-75|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-76|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-76|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-77|free", "category": "explicit_negative", "evidence": "No evidence of acute hemorrhage, mass effect, or midline shift is present."}
+{"uid": "CQ500-CT-77|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-78|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or focal ischemia."}
+{"uid": "CQ500-CT-78|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-79|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-79|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-8|free", "category": "uncertain", "evidence": "may represent a focal hemorrhage or a small calcification"}
+{"uid": "CQ500-CT-8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-80|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass, or midline shift."}
+{"uid": "CQ500-CT-80|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**."}
+{"uid": "CQ500-CT-81|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-81|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-82|free", "category": "explicit_negative", "evidence": "No evidence of intracranial hemorrhage, mass lesion, or midline shift is identified."}
+{"uid": "CQ500-CT-82|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-83|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-83|qa", "category": "positive", "evidence": "there is an area of intracranial hemorrhage"}
+{"uid": "CQ500-CT-84|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "CQ500-CT-84|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-85|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-85|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-86|free", "category": "positive", "evidence": "Acute left intraparenchymal hemorrhage with mass effect and midline shift to the right."}
+{"uid": "CQ500-CT-86|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-87|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage or hydrocephalus is identified."}
+{"uid": "CQ500-CT-87|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage"}
+{"uid": "CQ500-CT-88|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or hydrocephalus."}
+{"uid": "CQ500-CT-88|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-89|free", "category": "positive", "evidence": "Focal right frontal lobe hyperdensity, suggestive of intracranial hemorrhage."}
+{"uid": "CQ500-CT-89|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "CQ500-CT-9|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "CQ500-CT-9|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-90|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "CQ500-CT-90|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-91|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "CQ500-CT-91|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-92|free", "category": "positive", "evidence": "Focal right frontal/parietal hemorrhage."}
+{"uid": "CQ500-CT-92|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-93|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-93|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-94|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-94|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-95|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage or mass effect."}
+{"uid": "CQ500-CT-95|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-96|free", "category": "uncertain", "evidence": "suggestive of acute hemorrhage or calcifications"}
+{"uid": "CQ500-CT-96|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-97|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-97|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-98|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "CQ500-CT-98|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "CQ500-CT-99|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "CQ500-CT-99|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}

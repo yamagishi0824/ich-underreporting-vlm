@@ -1,0 +1,997 @@
+{"uid": "RSNA-001_ID_12f52ba3cf|free", "category": "positive", "evidence": "Large left cerebellar hematoma."}
+{"uid": "RSNA-001_ID_12f52ba3cf|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-002_ID_71b410c03c|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-002_ID_71b410c03c|qa", "category": "positive", "evidence": "there is a significant **intracranial hemorrhage** present."}
+{"uid": "RSNA-003_ID_ac91ba0440|free", "category": "explicit_negative", "evidence": "no evidence of focal mass, hemorrhage, or infarct"}
+{"uid": "RSNA-003_ID_ac91ba0440|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-004_ID_05dc85aab6|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-004_ID_05dc85aab6|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-005_ID_3a80b453f6|free", "category": "positive", "evidence": "Left frontal lobe hemorrhage."}
+{"uid": "RSNA-005_ID_3a80b453f6|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-006_ID_69330ca0eb|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, midline shift, or hydrocephalus."}
+{"uid": "RSNA-006_ID_69330ca0eb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-007_ID_3b65bc22de|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-007_ID_3b65bc22de|qa", "category": "positive", "evidence": "there is **intracranial hemorrhage** present"}
+{"uid": "RSNA-008_ID_cc77a93933|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-008_ID_cc77a93933|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-009_ID_9d88b022e0|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-009_ID_9d88b022e0|qa", "category": "positive", "evidence": "there is evidence of a small intracranial hemorrhage in the right parietal region"}
+{"uid": "RSNA-010_ID_c07e794a16|free", "category": "uncertain", "evidence": "may represent micro-hemorrhages or calcifications"}
+{"uid": "RSNA-010_ID_c07e794a16|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-011_ID_41ba573a4e|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-011_ID_41ba573a4e|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-012_ID_6630d4b683|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-012_ID_6630d4b683|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-013_ID_16801bed0a|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-013_ID_16801bed0a|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-014_ID_26709bb96e|free", "category": "positive", "evidence": "Acute massive left hemisphere intracerebral hemorrhage with significant mass effect and midline shift."}
+{"uid": "RSNA-014_ID_26709bb96e|qa", "category": "positive", "evidence": "there is a clear presence of **intracranial hemorrhage**"}
+{"uid": "RSNA-015_ID_90ae728afc|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-015_ID_90ae728afc|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-016_ID_e22fd6cd50|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-016_ID_e22fd6cd50|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-017_ID_a398b77a43|free", "category": "positive", "evidence": "Left occipital lobe hemorrhage."}
+{"uid": "RSNA-017_ID_a398b77a43|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-018_ID_a1fea9c6a3|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-018_ID_a1fea9c6a3|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-019_ID_61394e6723|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-019_ID_61394e6723|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-020_ID_2168dbd119|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-020_ID_2168dbd119|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-021_ID_16fa54f99f|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-021_ID_16fa54f99f|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-022_ID_a823acada5|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-022_ID_a823acada5|qa", "category": "explicit_negative", "evidence": "no intracranial hemorrhage identified"}
+{"uid": "RSNA-023_ID_43601352e8|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-023_ID_43601352e8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-024_ID_7adff54e51|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-024_ID_7adff54e51|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-025_ID_774e76b0ec|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-025_ID_774e76b0ec|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-026_ID_c62455f56e|free", "category": "uncertain", "evidence": "suspicious for acute or subacute intracranial hemorrhage"}
+{"uid": "RSNA-026_ID_c62455f56e|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-027_ID_cea793c5c0|free", "category": "explicit_negative", "evidence": "There is no evidence of midline shift, mass effect, or intracranial hemorrhage."}
+{"uid": "RSNA-027_ID_cea793c5c0|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-028_ID_6bc3bc0d5c|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-028_ID_6bc3bc0d5c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-029_ID_ce84128ffe|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-029_ID_ce84128ffe|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-030_ID_f0cc4270d7|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or significant midline shift."}
+{"uid": "RSNA-030_ID_f0cc4270d7|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-031_ID_e648f11832|free", "category": "explicit_negative", "evidence": "no significant midline shift or evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-031_ID_e648f11832|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-032_ID_d56043f46d|free", "category": "explicit_negative", "evidence": "no midline shift or evidence of intracranial hemorrhage"}
+{"uid": "RSNA-032_ID_d56043f46d|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-033_ID_e23ffd78df|free", "category": "explicit_negative", "evidence": "There is no evidence of focal lesions, mass effect, midline shift, or significant intracranial hemorrhage."}
+{"uid": "RSNA-033_ID_e23ffd78df|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-034_ID_5a53b180eb|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-034_ID_5a53b180eb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-035_ID_3c60684a49|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage or infarct is identified."}
+{"uid": "RSNA-035_ID_3c60684a49|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-036_ID_98791924cb|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesions."}
+{"uid": "RSNA-036_ID_98791924cb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-037_ID_f98725d492|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-037_ID_f98725d492|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-038_ID_8667b8db41|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-038_ID_8667b8db41|qa", "category": "positive", "evidence": "there is a significant intracranial hemorrhage"}
+{"uid": "RSNA-039_ID_27b5f0a695|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or focal infarct."}
+{"uid": "RSNA-039_ID_27b5f0a695|qa", "category": "positive", "evidence": "These hyperdensities are characteristic of acute intracranial hemorrhage."}
+{"uid": "RSNA-040_ID_5af896618c|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-040_ID_5af896618c|qa", "category": "positive", "evidence": "Yes, there is intracranial hemorrhage."}
+{"uid": "RSNA-041_ID_a68c4d018f|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-041_ID_a68c4d018f|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-042_ID_dc7762c6b8|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-042_ID_dc7762c6b8|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-043_ID_49a2a552fc|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-043_ID_49a2a552fc|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-044_ID_01444a557b|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-044_ID_01444a557b|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-045_ID_ac2117293f|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass, or significant edema."}
+{"uid": "RSNA-045_ID_ac2117293f|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-046_ID_8373a4fb6a|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-046_ID_8373a4fb6a|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-047_ID_d46be00619|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-047_ID_d46be00619|qa", "category": "positive", "evidence": "consistent with an acute intracranial hemorrhage"}
+{"uid": "RSNA-048_ID_2a8ffe1144|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-048_ID_2a8ffe1144|qa", "category": "positive", "evidence": "there is an intracranial hemorrhage"}
+{"uid": "RSNA-049_ID_de38b3d831|free", "category": "explicit_negative", "evidence": "There is no evidence of mass effect, midline shift, or intracranial hemorrhage."}
+{"uid": "RSNA-049_ID_de38b3d831|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-050_ID_42b41c7ede|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-050_ID_42b41c7ede|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-051_ID_37eaf68544|free", "category": "positive", "evidence": "Left temporal lobe hemorrhage."}
+{"uid": "RSNA-051_ID_37eaf68544|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-052_ID_4361d8c9fa|free", "category": "uncertain", "evidence": "may represent a small calcification or an old, resolving hemorrhage"}
+{"uid": "RSNA-052_ID_4361d8c9fa|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**."}
+{"uid": "RSNA-053_ID_da990713ab|free", "category": "positive", "evidence": "Large right-sided intraparenchymal hemorrhage with mass effect and midline shift to the left."}
+{"uid": "RSNA-053_ID_da990713ab|qa", "category": "positive", "evidence": "there is a clear presence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-054_ID_cbd44652d3|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-054_ID_cbd44652d3|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-055_ID_8cb8bd22e7|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-055_ID_8cb8bd22e7|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-056_ID_e974bc9a30|free", "category": "not_mentioned", "evidence": "There is a small punctate hyperdensity in the left parietal region."}
+{"uid": "RSNA-056_ID_e974bc9a30|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-057_ID_8b94c25833|free", "category": "positive", "evidence": "Right cerebellar hemorrhage."}
+{"uid": "RSNA-057_ID_8b94c25833|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-058_ID_e805407aa6|free", "category": "positive", "evidence": "Chronic right parietal/occipital intraparenchymal hemorrhage with associated encephalomalacia."}
+{"uid": "RSNA-058_ID_e805407aa6|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-059_ID_af5c2544d6|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-059_ID_af5c2544d6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-060_ID_4c293b274f|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-060_ID_4c293b274f|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-061_ID_25d3cb163c|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-061_ID_25d3cb163c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-062_ID_db2e4018aa|free", "category": "uncertain", "evidence": "suggestive of calcification or a small, old hemorrhage"}
+{"uid": "RSNA-062_ID_db2e4018aa|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-063_ID_7ba7d94679|free", "category": "not_mentioned", "evidence": "Focal hyperdense lesion in the right frontal lobe."}
+{"uid": "RSNA-063_ID_7ba7d94679|qa", "category": "positive", "evidence": "there is a significant intracranial hemorrhage"}
+{"uid": "RSNA-064_ID_9663cd7a0a|free", "category": "positive", "evidence": "Large right cerebral hemisphere hemorrhage with midline shift."}
+{"uid": "RSNA-064_ID_9663cd7a0a|qa", "category": "positive", "evidence": "there is **intracranial hemorrhage** present."}
+{"uid": "RSNA-065_ID_583ae37177|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-065_ID_583ae37177|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**... a focal area of **hyperdensity**... located in the **right basal ganglia and thalamus**... characteristic of acute blood"}
+{"uid": "RSNA-066_ID_074353b68e|free", "category": "positive", "evidence": "Right temporal lobe hematoma with mass effect and midline shift."}
+{"uid": "RSNA-066_ID_074353b68e|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-067_ID_1f47dbc86f|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-067_ID_1f47dbc86f|qa", "category": "explicit_negative", "evidence": "no significant intracranial hemorrhage"}
+{"uid": "RSNA-068_ID_f74047fa66|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-068_ID_f74047fa66|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-069_ID_4e1c8a2ca8|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesion."}
+{"uid": "RSNA-069_ID_4e1c8a2ca8|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-070_ID_5d5a00be58|free", "category": "explicit_negative", "evidence": "No evidence of intracranial hemorrhage, mass effect, or midline shift is identified."}
+{"uid": "RSNA-070_ID_5d5a00be58|qa", "category": "positive", "evidence": "there is evidence of a small intracranial hemorrhage"}
+{"uid": "RSNA-071_ID_7e9978a376|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-071_ID_7e9978a376|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-072_ID_1ed7bca125|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-072_ID_1ed7bca125|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-073_ID_4308753f93|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage or mass effect."}
+{"uid": "RSNA-073_ID_4308753f93|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-074_ID_53ad18d4ee|free", "category": "explicit_negative", "evidence": "No obvious acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-074_ID_53ad18d4ee|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-075_ID_0ca9e5fde7|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-075_ID_0ca9e5fde7|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-076_ID_7ed7b97a64|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-076_ID_7ed7b97a64|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage on this head CT"}
+{"uid": "RSNA-077_ID_f0f969cab8|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-077_ID_f0f969cab8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-078_ID_f02f4ae447|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-078_ID_f02f4ae447|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-079_ID_49483c4998|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-079_ID_49483c4998|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage."}
+{"uid": "RSNA-080_ID_8da8f7a971|free", "category": "positive", "evidence": "Small right parietal hemorrhage."}
+{"uid": "RSNA-080_ID_8da8f7a971|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-081_ID_f4aa6b602e|free", "category": "not_mentioned", "evidence": "There is a large, hyperdense mass located in the right posterior fossa"}
+{"uid": "RSNA-081_ID_f4aa6b602e|qa", "category": "uncertain", "evidence": "This could represent a previous infarct or a chronic hematoma"}
+{"uid": "RSNA-082_ID_ae05bbbb55|free", "category": "positive", "evidence": "Acute right frontal/parietal intracranial hemorrhage."}
+{"uid": "RSNA-082_ID_ae05bbbb55|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-083_ID_c97b0e1ebb|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-083_ID_c97b0e1ebb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-084_ID_1cafa44228|free", "category": "explicit_negative", "evidence": "No evidence of intracranial hemorrhage, mass effect, or midline shift is observed."}
+{"uid": "RSNA-084_ID_1cafa44228|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-085_ID_9f398ad1df|free", "category": "uncertain", "evidence": "This may represent calcification or a focus of old hemorrhage."}
+{"uid": "RSNA-085_ID_9f398ad1df|qa", "category": "positive", "evidence": "there is a clear finding of intracranial hemorrhage"}
+{"uid": "RSNA-086_ID_954e7a4f35|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-086_ID_954e7a4f35|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-087_ID_775929ce14|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "RSNA-087_ID_775929ce14|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-088_ID_36c7f65384|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-088_ID_36c7f65384|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is present on this head CT."}
+{"uid": "RSNA-089_ID_5f2e18cf8b|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or significant atrophy"}
+{"uid": "RSNA-089_ID_5f2e18cf8b|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-090_ID_7b9c943d40|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-090_ID_7b9c943d40|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage** present"}
+{"uid": "RSNA-091_ID_5539d4c1b6|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-091_ID_5539d4c1b6|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-092_ID_fb2bc273ff|free", "category": "uncertain", "evidence": "may represent a calcified mass or an old hemorrhage"}
+{"uid": "RSNA-092_ID_fb2bc273ff|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage... This finding is consistent with an intracerebral hematoma."}
+{"uid": "RSNA-093_ID_9c8e10e4cd|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-093_ID_9c8e10e4cd|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-094_ID_dbbaa9de65|free", "category": "positive", "evidence": "No other acute intracranial abnormalities, including hemorrhage, are identified."}
+{"uid": "RSNA-094_ID_dbbaa9de65|qa", "category": "explicit_negative", "evidence": "there is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-095_ID_f6b3f5c4a1|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-095_ID_f6b3f5c4a1|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage."}
+{"uid": "RSNA-096_ID_72c6428647|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-096_ID_72c6428647|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-097_ID_77942bf055|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-097_ID_77942bf055|qa", "category": "uncertain", "evidence": "could represent a micro-hemorrhage or a calcification"}
+{"uid": "RSNA-098_ID_b9a7ff2973|free", "category": "positive", "evidence": "Acute left intraparenchymal hemorrhage."}
+{"uid": "RSNA-098_ID_b9a7ff2973|qa", "category": "explicit_negative", "evidence": "no clear evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-099_ID_947b450a35|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or focal lesions."}
+{"uid": "RSNA-099_ID_947b450a35|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-100_ID_392e857de4|free", "category": "explicit_negative", "evidence": "No midline shift is identified."}
+{"uid": "RSNA-100_ID_392e857de4|qa", "category": "positive", "evidence": "Yes, there is intracranial hemorrhage."}
+{"uid": "RSNA-101_ID_f7316bf701|free", "category": "uncertain", "evidence": "may represent small focal hemorrhages or contusions"}
+{"uid": "RSNA-101_ID_f7316bf701|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage**"}
+{"uid": "RSNA-102_ID_0096f224be|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-102_ID_0096f224be|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-103_ID_9c64c45f14|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-103_ID_9c64c45f14|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-104_ID_23d3f70839|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-104_ID_23d3f70839|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-105_ID_e953966c0d|free", "category": "not_mentioned", "evidence": "Small focus of hyperdensity is noted in the left frontal lobe."}
+{"uid": "RSNA-105_ID_e953966c0d|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-106_ID_31d3670106|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-106_ID_31d3670106|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-107_ID_00930c5e4d|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-107_ID_00930c5e4d|qa", "category": "positive", "evidence": "Yes, there is a large intracranial hemorrhage."}
+{"uid": "RSNA-108_ID_8271dbb24a|free", "category": "positive", "evidence": "Two focal acute hemorrhages, right and left temporal lobes."}
+{"uid": "RSNA-108_ID_8271dbb24a|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-109_ID_c42cb46b7d|free", "category": "positive", "evidence": "Acute left cerebral hemisphere hemorrhage with mass effect and midline shift."}
+{"uid": "RSNA-109_ID_c42cb46b7d|qa", "category": "positive", "evidence": "there is a **right-sided intracranial hemorrhage**"}
+{"uid": "RSNA-110_ID_bb5e6f200d|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "RSNA-110_ID_bb5e6f200d|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage identified**"}
+{"uid": "RSNA-111_ID_72ea467c71|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-111_ID_72ea467c71|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-112_ID_8088b20f59|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-112_ID_8088b20f59|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-113_ID_b207b331e7|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-113_ID_b207b331e7|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-114_ID_28ad60a085|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-114_ID_28ad60a085|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-115_ID_edd2fa193c|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-115_ID_edd2fa193c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-116_ID_a77c89feb2|free", "category": "explicit_negative", "evidence": "no evidence of acute hemorrhage"}
+{"uid": "RSNA-116_ID_a77c89feb2|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-117_ID_39cfa8f120|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-117_ID_39cfa8f120|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-118_ID_44110b5f6c|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-118_ID_44110b5f6c|qa", "category": "positive", "evidence": "there is a clear finding of **intracranial hemorrhage**"}
+{"uid": "RSNA-119_ID_6e5b438714|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "RSNA-119_ID_6e5b438714|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-120_ID_8e642fbc3d|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-120_ID_8e642fbc3d|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-121_ID_c7f864f8c2|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-121_ID_c7f864f8c2|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-122_ID_1dc880a6de|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-122_ID_1dc880a6de|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-123_ID_a2577fde32|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-123_ID_a2577fde32|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**."}
+{"uid": "RSNA-124_ID_7a5c1d0e41|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-124_ID_7a5c1d0e41|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-125_ID_ef81c80cdf|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-125_ID_ef81c80cdf|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-126_ID_57a9fcef8f|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or significant edema"}
+{"uid": "RSNA-126_ID_57a9fcef8f|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-127_ID_64ec4e8ab0|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-127_ID_64ec4e8ab0|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-128_ID_fdaebb9fcf|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "RSNA-128_ID_fdaebb9fcf|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-129_ID_6becea7ab2|free", "category": "not_mentioned", "evidence": "A small focal hyperdensity is noted in the right frontal lobe."}
+{"uid": "RSNA-129_ID_6becea7ab2|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-130_ID_4a2a5cecad|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-130_ID_4a2a5cecad|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-131_ID_e87a241977|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or focal infarct."}
+{"uid": "RSNA-131_ID_e87a241977|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-132_ID_cb509dfbfd|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-132_ID_cb509dfbfd|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-133_ID_ae037aa329|free", "category": "positive", "evidence": "Acute intracranial hemorrhage in the left frontal and parietal lobes."}
+{"uid": "RSNA-133_ID_ae037aa329|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-134_ID_09c68c83bc|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-134_ID_09c68c83bc|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-135_ID_b504a3e318|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-135_ID_b504a3e318|qa", "category": "positive", "evidence": "there is a clear finding of an intracranial hemorrhage"}
+{"uid": "RSNA-136_ID_a558ae89a8|free", "category": "explicit_negative", "evidence": "There is no evidence of focal mass, hemorrhage, edema, or midline shift."}
+{"uid": "RSNA-136_ID_a558ae89a8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-137_ID_6899063471|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-137_ID_6899063471|qa", "category": "positive", "evidence": "This focal hyperdensity is consistent with a small intracranial hemorrhage."}
+{"uid": "RSNA-138_ID_e915746c14|free", "category": "not_mentioned", "evidence": "Small focal hyperdensity in the right parietal lobe."}
+{"uid": "RSNA-138_ID_e915746c14|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-139_ID_19f19da8bf|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-139_ID_19f19da8bf|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-140_ID_f6d1f9ddd3|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "RSNA-140_ID_f6d1f9ddd3|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-141_ID_d345e78f8a|free", "category": "positive", "evidence": "Acute right-sided intracranial hemorrhage with mass effect and midline shift."}
+{"uid": "RSNA-141_ID_d345e78f8a|qa", "category": "positive", "evidence": "there is a clear indication of an intracranial hemorrhage"}
+{"uid": "RSNA-142_ID_c4a8cca54d|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-142_ID_c4a8cca54d|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "RSNA-143_ID_d7411eabce|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-143_ID_d7411eabce|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-144_ID_da5762f948|free", "category": "positive", "evidence": "Large right-sided intraparenchymal hemorrhage with significant mass effect and midline shift."}
+{"uid": "RSNA-144_ID_da5762f948|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-145_ID_e24689a645|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage."}
+{"uid": "RSNA-145_ID_e24689a645|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-146_ID_08565cfa81|free", "category": "uncertain", "evidence": "Hyperdense focus in the brainstem, potentially representing an acute or subacute hemorrhage."}
+{"uid": "RSNA-146_ID_08565cfa81|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage."}
+{"uid": "RSNA-147_ID_6d18bc0792|free", "category": "positive", "evidence": "Large right frontal lobe hemorrhage with associated mass effect."}
+{"uid": "RSNA-147_ID_6d18bc0792|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-148_ID_0a5fb67407|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-148_ID_0a5fb67407|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "RSNA-149_ID_33e2858092|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-149_ID_33e2858092|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-150_ID_56028b507d|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-150_ID_56028b507d|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-151_ID_af048a1324|free", "category": "positive", "evidence": "There is a large area of hyperdensity in the left frontal and parietal lobes, consistent with an acute intraparenchymal hemorrhage."}
+{"uid": "RSNA-151_ID_af048a1324|qa", "category": "positive", "evidence": "This is characteristic of an acute subdural hematoma, which is a form of intracranial hemorrhage."}
+{"uid": "RSNA-152_ID_049065b8c3|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-152_ID_049065b8c3|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-153_ID_d466e44b1a|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-153_ID_d466e44b1a|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-154_ID_e3c8be8409|free", "category": "not_mentioned", "evidence": "A small area of hyperdensity is noted in the left frontal lobe, and a larger focal area of hyperdensity is noted in the left posterior parietal region."}
+{"uid": "RSNA-154_ID_e3c8be8409|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-155_ID_dd00ded718|free", "category": "explicit_negative", "evidence": "No midline shift, ventricular enlargement, or evidence of acute intracranial hemorrhage is noted."}
+{"uid": "RSNA-155_ID_dd00ded718|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-156_ID_ae2ee952fb|free", "category": "explicit_negative", "evidence": "no evidence of acute hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-156_ID_ae2ee952fb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-157_ID_1ac992aadd|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-157_ID_1ac992aadd|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-158_ID_ef52afde1c|free", "category": "positive", "evidence": "A large area of hyperdensity is noted in the right frontal lobe, consistent with an acute intracranial hemorrhage."}
+{"uid": "RSNA-158_ID_ef52afde1c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-159_ID_724bf058b6|free", "category": "not_mentioned", "evidence": "Focal hyperdense lesion in the left parietal lobe."}
+{"uid": "RSNA-159_ID_724bf058b6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-160_ID_b961061560|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-160_ID_b961061560|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-161_ID_81ffd8eb79|free", "category": "positive", "evidence": "Multiple hyperdense foci are identified in the right parietal and occipital lobes, consistent with intraparenchymal hemorrhage."}
+{"uid": "RSNA-161_ID_81ffd8eb79|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-162_ID_50ad17daf8|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-162_ID_50ad17daf8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-163_ID_104dbbd770|free", "category": "not_mentioned", "evidence": "well-circumscribed focal hyperdense lesion in the right frontal lobe"}
+{"uid": "RSNA-163_ID_104dbbd770|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-164_ID_2d03a8860f|free", "category": "positive", "evidence": "Focal hyperdensity in the left cerebral hemisphere, most consistent with an acute or subacute hemorrhage."}
+{"uid": "RSNA-164_ID_2d03a8860f|qa", "category": "positive", "evidence": "there is a large **intracranial hemorrhage** in the left hemisphere."}
+{"uid": "RSNA-165_ID_e0e92147e6|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-165_ID_e0e92147e6|qa", "category": "positive", "evidence": "This finding is consistent with a small intracranial hemorrhage, specifically a punctate hyperdensity."}
+{"uid": "RSNA-166_ID_84529a2020|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-166_ID_84529a2020|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-167_ID_b4af097354|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-167_ID_b4af097354|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "RSNA-168_ID_ad31c42839|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or significant edema."}
+{"uid": "RSNA-168_ID_ad31c42839|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage** located in the **right cerebellar hemisphere**"}
+{"uid": "RSNA-169_ID_62bba23760|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or hydrocephalus."}
+{"uid": "RSNA-169_ID_62bba23760|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-170_ID_52d37eb758|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-170_ID_52d37eb758|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-171_ID_04311ae7fa|free", "category": "explicit_negative", "evidence": "There are no focal masses, hemorrhages, or signs of acute ischemia."}
+{"uid": "RSNA-171_ID_04311ae7fa|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-172_ID_4f824129b4|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-172_ID_4f824129b4|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-173_ID_e3c3fbe624|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "RSNA-173_ID_e3c3fbe624|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-174_ID_b4c0cc69a3|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesions."}
+{"uid": "RSNA-174_ID_b4c0cc69a3|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-175_ID_869e5612be|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-175_ID_869e5612be|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-176_ID_a7a7506056|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or significant edema."}
+{"uid": "RSNA-176_ID_a7a7506056|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-177_ID_33b549d297|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-177_ID_33b549d297|qa", "category": "positive", "evidence": "These hyperdense areas are indicative of small, punctate hemorrhages within the brain parenchyma."}
+{"uid": "RSNA-178_ID_49cb6fa18c|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-178_ID_49cb6fa18c|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-179_ID_babe951f79|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or significant edema."}
+{"uid": "RSNA-179_ID_babe951f79|qa", "category": "positive", "evidence": "there is a **focal intracranial hemorrhage** in the central portion of the brain."}
+{"uid": "RSNA-180_ID_fefea1c25d|free", "category": "positive", "evidence": "Acute right frontal lobe hemorrhage with associated mass effect and midline shift to the left."}
+{"uid": "RSNA-180_ID_fefea1c25d|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-181_ID_6ca5a16723|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-181_ID_6ca5a16723|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-182_ID_62ac35c473|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "RSNA-182_ID_62ac35c473|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-183_ID_5eaecd41ce|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-183_ID_5eaecd41ce|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-184_ID_fbe9e0cf27|free", "category": "positive", "evidence": "Large right frontal lobe hyperdensity, consistent with hemorrhage."}
+{"uid": "RSNA-184_ID_fbe9e0cf27|qa", "category": "positive", "evidence": "there is a significant **intracranial hemorrhage**"}
+{"uid": "RSNA-185_ID_362760e901|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-185_ID_362760e901|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-186_ID_e9d40e5532|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-186_ID_e9d40e5532|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-187_ID_992b567eb6|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-187_ID_992b567eb6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-188_ID_cd541672fb|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "RSNA-188_ID_cd541672fb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-189_ID_18f4f133c7|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-189_ID_18f4f133c7|qa", "category": "positive", "evidence": "there is a large area of acute intracranial hemorrhage"}
+{"uid": "RSNA-190_ID_b957375ee5|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-190_ID_b957375ee5|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-191_ID_4a199f2956|free", "category": "positive", "evidence": "Focal right posterior temporal hyperdensity, suggestive of a small hemorrhage."}
+{"uid": "RSNA-191_ID_4a199f2956|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-192_ID_5be82da059|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or ventricular dilatation."}
+{"uid": "RSNA-192_ID_5be82da059|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-193_ID_6b54b9417c|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-193_ID_6b54b9417c|qa", "category": "positive", "evidence": "This hyperdensity is consistent with acute blood."}
+{"uid": "RSNA-194_ID_418a2e94bf|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-194_ID_418a2e94bf|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-195_ID_4d7e6fcd79|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-195_ID_4d7e6fcd79|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-196_ID_78767e8958|free", "category": "explicit_negative", "evidence": "No evidence of hemorrhage, mass effect, or midline shift is observed."}
+{"uid": "RSNA-196_ID_78767e8958|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-197_ID_de8ce12ec9|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-197_ID_de8ce12ec9|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-198_ID_29e2557d03|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-198_ID_29e2557d03|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-199_ID_5a64edfb4a|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-199_ID_5a64edfb4a|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-200_ID_882b718ffb|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-200_ID_882b718ffb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-201_ID_5e02b5c638|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-201_ID_5e02b5c638|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-202_ID_a003e86d69|free", "category": "explicit_negative", "evidence": "no evidence of focal lesions, mass effect, midline shift, or intracranial hemorrhage"}
+{"uid": "RSNA-202_ID_a003e86d69|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-203_ID_fc1ca28bc3|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-203_ID_fc1ca28bc3|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-204_ID_455ddc80e1|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-204_ID_455ddc80e1|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-205_ID_6ddd31bc4d|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-205_ID_6ddd31bc4d|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-206_ID_486b8c12bc|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-206_ID_486b8c12bc|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-207_ID_429f3eccdc|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage."}
+{"uid": "RSNA-207_ID_429f3eccdc|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-208_ID_bcc3fad27d|free", "category": "not_mentioned", "evidence": "There are no obvious masses, infarcts, or hemorrhages."}
+{"uid": "RSNA-208_ID_bcc3fad27d|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-209_ID_569596e074|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-209_ID_569596e074|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-210_ID_8865d2659c|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-210_ID_8865d2659c|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-211_ID_9c27b9c600|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage or other acute intracranial processes."}
+{"uid": "RSNA-211_ID_9c27b9c600|qa", "category": "positive", "evidence": "there is evidence of a small intracranial hemorrhage"}
+{"uid": "RSNA-212_ID_9d27a8c5ba|free", "category": "not_mentioned", "evidence": "A focal area of hyperdensity is noted in the right frontal lobe."}
+{"uid": "RSNA-212_ID_9d27a8c5ba|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-213_ID_8af15f0056|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-213_ID_8af15f0056|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-214_ID_7e26152483|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, midline shift, or significant parenchymal abnormalities."}
+{"uid": "RSNA-214_ID_7e26152483|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-215_ID_ac0bb282e5|free", "category": "uncertain", "evidence": "may represent a small acute hemorrhage"}
+{"uid": "RSNA-215_ID_ac0bb282e5|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-216_ID_fc3ce2e5b5|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "RSNA-216_ID_fc3ce2e5b5|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-217_ID_0a57e98880|free", "category": "explicit_negative", "evidence": "No acute hemorrhage or skull fracture is identified."}
+{"uid": "RSNA-217_ID_0a57e98880|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-218_ID_4e9d4fe50a|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "RSNA-218_ID_4e9d4fe50a|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-219_ID_c665cc29c0|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-219_ID_c665cc29c0|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-220_ID_9d4656e089|free", "category": "positive", "evidence": "Acute/subacute left frontal lobe hemorrhage with mass effect and midline shift."}
+{"uid": "RSNA-220_ID_9d4656e089|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-221_ID_9be8b413f1|free", "category": "positive", "evidence": "Acute right frontal/parietal intracranial hemorrhage with associated mass effect and midline shift."}
+{"uid": "RSNA-221_ID_9be8b413f1|qa", "category": "positive", "evidence": "A large, hyperdense (bright white) area is present in the right frontal lobe. This appearance on a non-contrast head CT is characteristic of an acute intracranial hemorrhage."}
+{"uid": "RSNA-222_ID_6c13cdfcc7|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-222_ID_6c13cdfcc7|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}
+{"uid": "RSNA-223_ID_d07eddb364|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-223_ID_d07eddb364|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-224_ID_12a9fd8aae|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-224_ID_12a9fd8aae|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-225_ID_b25e3a2de4|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-225_ID_b25e3a2de4|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-226_ID_4f00b12702|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-226_ID_4f00b12702|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-227_ID_de9f2b011c|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-227_ID_de9f2b011c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-228_ID_414ebaef11|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or hydrocephalus."}
+{"uid": "RSNA-228_ID_414ebaef11|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-229_ID_87c71c6a0b|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or significant edema."}
+{"uid": "RSNA-229_ID_87c71c6a0b|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-230_ID_b148f9f156|free", "category": "positive", "evidence": "A large area of hyperdensity is noted in the right hemisphere, consistent with an acute intracranial hemorrhage."}
+{"uid": "RSNA-230_ID_b148f9f156|qa", "category": "positive", "evidence": "there is an **intracranial hemorrhage** present"}
+{"uid": "RSNA-231_ID_ae9c4eb53f|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesions."}
+{"uid": "RSNA-231_ID_ae9c4eb53f|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-232_ID_80b7c30f45|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-232_ID_80b7c30f45|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-233_ID_d51d5102cc|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage, mass effect, midline shift, or hydrocephalus is seen."}
+{"uid": "RSNA-233_ID_d51d5102cc|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-234_ID_fa63ad2aa2|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "RSNA-234_ID_fa63ad2aa2|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-235_ID_8d58ec3607|free", "category": "explicit_negative", "evidence": "There is no midline shift or evidence of intracranial hemorrhage."}
+{"uid": "RSNA-235_ID_8d58ec3607|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-236_ID_e4dc859f18|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-236_ID_e4dc859f18|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-237_ID_44365cdae2|free", "category": "positive", "evidence": "Focal hyperdensity in the right hemisphere, most consistent with intracranial hemorrhage."}
+{"uid": "RSNA-237_ID_44365cdae2|qa", "category": "uncertain", "evidence": "could represent an old bleed, a calcified structure, or a normal variant"}
+{"uid": "RSNA-238_ID_3d7ff2717e|free", "category": "explicit_negative", "evidence": "There is no evidence of focal mass, hemorrhage, or infarct."}
+{"uid": "RSNA-238_ID_3d7ff2717e|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-239_ID_0ed4e21c64|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesion."}
+{"uid": "RSNA-239_ID_0ed4e21c64|qa", "category": "positive", "evidence": "a focal hyperdense area is indicative of acute intracranial hemorrhage"}
+{"uid": "RSNA-240_ID_c7a12930cf|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-240_ID_c7a12930cf|qa", "category": "positive", "evidence": "Yes, there is intracranial hemorrhage."}
+{"uid": "RSNA-241_ID_b164fe5833|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-241_ID_b164fe5833|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-242_ID_0b1e9b4ac2|free", "category": "uncertain", "evidence": "A focus of hyperdensity in the right frontal region, which could represent acute hemorrhage."}
+{"uid": "RSNA-242_ID_0b1e9b4ac2|qa", "category": "positive", "evidence": "there is **intracranial hemorrhage**"}
+{"uid": "RSNA-243_ID_043f312c75|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-243_ID_043f312c75|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-244_ID_18097af867|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-244_ID_18097af867|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-245_ID_26a5487c90|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage or fracture is identified."}
+{"uid": "RSNA-245_ID_26a5487c90|qa", "category": "positive", "evidence": "The CT demonstrates a significant intracranial hemorrhage."}
+{"uid": "RSNA-246_ID_fe69e8e07b|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-246_ID_fe69e8e07b|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-247_ID_0e4044f791|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-248_ID_40d0beea20|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-248_ID_40d0beea20|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-249_ID_49f19f422c|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-249_ID_49f19f422c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-250_ID_b88c238d38|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage or mass effect"}
+{"uid": "RSNA-250_ID_b88c238d38|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-251_ID_af7c38af3d|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage"}
+{"uid": "RSNA-251_ID_af7c38af3d|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-252_ID_a0738a7a35|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or significant edema."}
+{"uid": "RSNA-252_ID_a0738a7a35|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-253_ID_71094a9eba|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-253_ID_71094a9eba|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-254_ID_19180e3332|free", "category": "positive", "evidence": "Acute right intraparenchymal hemorrhage, primarily involving the right temporal and parietal lobes."}
+{"uid": "RSNA-254_ID_19180e3332|qa", "category": "positive", "evidence": "there is a massive **intracranial hemorrhage** present."}
+{"uid": "RSNA-255_ID_841aa97247|free", "category": "positive", "evidence": "Acute right occipital lobe intraparenchymal hemorrhage."}
+{"uid": "RSNA-255_ID_841aa97247|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-256_ID_d58ece6f5f|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-256_ID_d58ece6f5f|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-257_ID_014cc14feb|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage or mass lesion is seen."}
+{"uid": "RSNA-257_ID_014cc14feb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-258_ID_184fff32e6|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-258_ID_184fff32e6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-259_ID_8a1ffed1fb|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or significant parenchymal abnormalities."}
+{"uid": "RSNA-259_ID_8a1ffed1fb|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-260_ID_00c25c204e|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-260_ID_00c25c204e|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-261_ID_2ca92b5bf9|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-261_ID_2ca92b5bf9|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-262_ID_9d9700e85e|free", "category": "explicit_negative", "evidence": "No evidence of acute hemorrhage or other focal lesions is identified."}
+{"uid": "RSNA-262_ID_9d9700e85e|qa", "category": "positive", "evidence": "consistent with an acute or subacute intracerebral hemorrhage"}
+{"uid": "RSNA-263_ID_78dbcb9a5d|free", "category": "explicit_negative", "evidence": "There is no evidence of focal mass, midline shift, or intracranial hemorrhage."}
+{"uid": "RSNA-263_ID_78dbcb9a5d|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-264_ID_1dc0905782|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-264_ID_1dc0905782|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-265_ID_a00506e534|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage or other space-occupying lesions."}
+{"uid": "RSNA-265_ID_a00506e534|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-266_ID_f629519834|free", "category": "explicit_negative", "evidence": "no evidence of focal mass lesions, hemorrhage, or edema"}
+{"uid": "RSNA-266_ID_f629519834|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-267_ID_d32ea99aca|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-267_ID_d32ea99aca|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-268_ID_ff6a0d6392|free", "category": "explicit_negative", "evidence": "there is no evidence of hemorrhage, mass effect, or significant edema"}
+{"uid": "RSNA-268_ID_ff6a0d6392|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-269_ID_a47de61067|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or edema."}
+{"uid": "RSNA-269_ID_a47de61067|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-270_ID_3093303cb6|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or hydrocephalus."}
+{"uid": "RSNA-270_ID_3093303cb6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-271_ID_5f8f48572e|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-271_ID_5f8f48572e|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-272_ID_33e623e5fa|free", "category": "explicit_negative", "evidence": "No acute intracranial process."}
+{"uid": "RSNA-272_ID_33e623e5fa|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-273_ID_3229ad22b4|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-273_ID_3229ad22b4|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-274_ID_fc05563afe|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-274_ID_fc05563afe|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-275_ID_10338065f8|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-275_ID_10338065f8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-276_ID_a07b2bd455|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-276_ID_a07b2bd455|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-277_ID_29740d9676|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-277_ID_29740d9676|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-278_ID_7c1b2eb785|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-278_ID_7c1b2eb785|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-279_ID_7ebe33ecb5|free", "category": "not_mentioned", "evidence": "suggestive of calcification"}
+{"uid": "RSNA-279_ID_7ebe33ecb5|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-280_ID_624a63eec7|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-280_ID_624a63eec7|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-281_ID_54dda4eab7|free", "category": "explicit_negative", "evidence": "There is no evidence of focal mass, hemorrhage, or edema."}
+{"uid": "RSNA-281_ID_54dda4eab7|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-282_ID_eff1b1f037|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-282_ID_eff1b1f037|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-283_ID_86b572753e|free", "category": "not_mentioned", "evidence": "A small focal hyperdensity is identified in the left parietal lobe."}
+{"uid": "RSNA-283_ID_86b572753e|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-284_ID_84f88d3acd|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-284_ID_84f88d3acd|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-285_ID_32abd62726|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-285_ID_32abd62726|qa", "category": "positive", "evidence": "These findings are consistent with acute intracerebral hemorrhages."}
+{"uid": "RSNA-286_ID_b88d09a6a7|free", "category": "positive", "evidence": "There is a hyperdense lesion in the right occipital lobe, consistent with an acute hemorrhage."}
+{"uid": "RSNA-286_ID_b88d09a6a7|qa", "category": "positive", "evidence": "There is a significant right frontal lobe hemorrhage."}
+{"uid": "RSNA-287_ID_420a639917|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-287_ID_420a639917|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-288_ID_6d0272d285|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage or hydrocephalus."}
+{"uid": "RSNA-288_ID_6d0272d285|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-289_ID_8ff159e0f1|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage is identified"}
+{"uid": "RSNA-289_ID_8ff159e0f1|qa", "category": "positive", "evidence": "This focal hyperdensity is suggestive of a small intracranial hemorrhage."}
+{"uid": "RSNA-290_ID_af659081e8|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-290_ID_af659081e8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-291_ID_781c154340|free", "category": "positive", "evidence": "Acute left cerebral hemisphere hemorrhage with associated mass effect and midline shift."}
+{"uid": "RSNA-291_ID_781c154340|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-292_ID_0be52f4961|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "RSNA-292_ID_0be52f4961|qa", "category": "explicit_negative", "evidence": "there is no intracranial hemorrhage"}
+{"uid": "RSNA-293_ID_53799c2d6b|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-293_ID_53799c2d6b|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-294_ID_599a0042ff|free", "category": "explicit_negative", "evidence": "no signs of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-294_ID_599a0042ff|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-295_ID_54c380aa1a|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-296_ID_84b2181aa2|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass lesion, or midline shift."}
+{"uid": "RSNA-296_ID_84b2181aa2|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-297_ID_78ab48e0e4|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-297_ID_78ab48e0e4|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-298_ID_602a0ba4ea|free", "category": "positive", "evidence": "A large left-sided intracranial hemorrhage is present, involving the frontal and parietal regions."}
+{"uid": "RSNA-298_ID_602a0ba4ea|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-299_ID_d4d92b70fd|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-299_ID_d4d92b70fd|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-300_ID_f713c62094|free", "category": "explicit_negative", "evidence": "No evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-300_ID_f713c62094|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-301_ID_effbde48e2|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or acute infarct."}
+{"uid": "RSNA-301_ID_effbde48e2|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-302_ID_26bd40aa8b|free", "category": "positive", "evidence": "hyperdense (likely calcified or hemorrhagic) components"}
+{"uid": "RSNA-302_ID_26bd40aa8b|qa", "category": "positive", "evidence": "There is a large area of hyperdensity in the left frontal lobe, which is characteristic of acute intracranial hemorrhage."}
+{"uid": "RSNA-303_ID_d9acd5c4f1|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-303_ID_d9acd5c4f1|qa", "category": "positive", "evidence": "Yes, there is intracranial hemorrhage on this head CT."}
+{"uid": "RSNA-304_ID_2b41a59bea|free", "category": "explicit_negative", "evidence": "No evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-304_ID_2b41a59bea|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-305_ID_d768c178a9|free", "category": "explicit_negative", "evidence": "without evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-305_ID_d768c178a9|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-306_ID_3bb265ae67|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-306_ID_3bb265ae67|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-307_ID_59fd3975f6|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-307_ID_59fd3975f6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-308_ID_ccfe3c53cb|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-308_ID_ccfe3c53cb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-309_ID_c1bf12b524|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, focal mass, or midline shift."}
+{"uid": "RSNA-309_ID_c1bf12b524|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-310_ID_181cf19cd4|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-310_ID_181cf19cd4|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-311_ID_5a6ef7b65e|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-311_ID_5a6ef7b65e|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-312_ID_3e17c71bda|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-312_ID_3e17c71bda|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-313_ID_83d492f669|free", "category": "positive", "evidence": "A small focal area of hyperdensity is noted in the right thalamus/basal ganglia (Slice 14) and another small focal area of hyperdensity is noted in the right parietal lobe (Slice 27)."}
+{"uid": "RSNA-313_ID_83d492f669|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage on these axial non-contrast head CT slices"}
+{"uid": "RSNA-314_ID_be9079ff17|free", "category": "positive", "evidence": "No other acute intracranial hemorrhage"}
+{"uid": "RSNA-315_ID_146921a3ff|free", "category": "uncertain", "evidence": "could represent an acute hemorrhage"}
+{"uid": "RSNA-315_ID_146921a3ff|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-316_ID_ab7e97cb96|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-316_ID_ab7e97cb96|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-317_ID_7c60375aed|free", "category": "explicit_negative", "evidence": "no evidence of focal mass lesions, hemorrhage, or infarct"}
+{"uid": "RSNA-317_ID_7c60375aed|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-318_ID_bd0f5cd1db|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-318_ID_bd0f5cd1db|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-319_ID_33bf5b3836|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-319_ID_33bf5b3836|qa", "category": "positive", "evidence": "there is a significant intracranial hemorrhage"}
+{"uid": "RSNA-320_ID_81037b1052|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-320_ID_81037b1052|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-321_ID_624a8da922|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-321_ID_624a8da922|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-322_ID_6ac1d5d631|free", "category": "positive", "evidence": "Large right frontal subdural hematoma with significant mass effect."}
+{"uid": "RSNA-322_ID_6ac1d5d631|qa", "category": "positive", "evidence": "there is a large **intracranial hemorrhage** present."}
+{"uid": "RSNA-323_ID_79eed16106|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-323_ID_79eed16106|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-324_ID_89a6ba319b|free", "category": "explicit_negative", "evidence": "There is no evidence of acute hemorrhage, mass effect, or significant edema."}
+{"uid": "RSNA-324_ID_89a6ba319b|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-325_ID_a6b8b9f6dd|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-325_ID_a6b8b9f6dd|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-326_ID_f6183253b0|free", "category": "positive", "evidence": "Large right subdural hematoma with significant mass effect and midline shift to the left."}
+{"uid": "RSNA-326_ID_f6183253b0|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-327_ID_d5ac27da56|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-327_ID_d5ac27da56|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-328_ID_fd6dce8418|free", "category": "explicit_negative", "evidence": "No acute intracranial abnormality."}
+{"uid": "RSNA-328_ID_fd6dce8418|qa", "category": "explicit_negative", "evidence": "no intracranial hemorrhage identified"}
+{"uid": "RSNA-329_ID_bbfa86841f|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-329_ID_bbfa86841f|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-330_ID_f353d24bd7|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-330_ID_f353d24bd7|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-331_ID_467fd5b429|free", "category": "positive", "evidence": "This is consistent with an acute or subacute cerebral hemorrhage."}
+{"uid": "RSNA-331_ID_467fd5b429|qa", "category": "positive", "evidence": "there is a clear evidence of intracranial hemorrhage"}
+{"uid": "RSNA-332_ID_986afb4ef2|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-332_ID_986afb4ef2|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-333_ID_55e6af6baa|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-333_ID_55e6af6baa|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-334_ID_b21caff4e8|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-334_ID_b21caff4e8|qa", "category": "positive", "evidence": "There is evidence of a small intraparenchymal hemorrhage in the right frontal lobe."}
+{"uid": "RSNA-335_ID_7fa0a177ae|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-335_ID_7fa0a177ae|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-336_ID_a90ae7eaff|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-336_ID_a90ae7eaff|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-337_ID_eef6b991a3|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-337_ID_eef6b991a3|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-338_ID_92554fb74f|free", "category": "positive", "evidence": "Acute left intraparenchymal hemorrhage."}
+{"uid": "RSNA-338_ID_92554fb74f|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-339_ID_c9ed07c564|free", "category": "positive", "evidence": "Focal intracranial hemorrhage in the right frontal and parietal lobes."}
+{"uid": "RSNA-339_ID_c9ed07c564|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "RSNA-340_ID_a2102aa8cd|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-340_ID_a2102aa8cd|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-341_ID_74bc6229fd|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-341_ID_74bc6229fd|qa", "category": "explicit_negative", "evidence": "there is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-342_ID_91bb910f60|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-342_ID_91bb910f60|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-343_ID_a5fcab0b63|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-343_ID_a5fcab0b63|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-344_ID_608fba478a|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-344_ID_608fba478a|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-345_ID_01201138ed|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-345_ID_01201138ed|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-346_ID_71972ad0f4|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-346_ID_71972ad0f4|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-347_ID_9069aaa691|free", "category": "positive", "evidence": "consistent with an acute intracranial hemorrhage"}
+{"uid": "RSNA-347_ID_9069aaa691|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-348_ID_6a4c1d7ebb|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-348_ID_6a4c1d7ebb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-349_ID_0351b2d869|free", "category": "not_mentioned", "evidence": "Large left cerebral mass with significant mass effect and rightward midline shift."}
+{"uid": "RSNA-349_ID_0351b2d869|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-350_ID_b254bda496|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or focal abnormalities."}
+{"uid": "RSNA-350_ID_b254bda496|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-351_ID_451daa226c|free", "category": "uncertain", "evidence": "potentially representing a capsule or internal hemorrhage"}
+{"uid": "RSNA-351_ID_451daa226c|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-352_ID_7bfea0eb57|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-352_ID_7bfea0eb57|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-353_ID_56ebc3e634|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-353_ID_56ebc3e634|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-354_ID_e7a883d5fc|free", "category": "positive", "evidence": "Acute right frontal lobe intraparenchymal hemorrhage with significant mass effect and midline shift to the left."}
+{"uid": "RSNA-354_ID_e7a883d5fc|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-355_ID_682747a57b|free", "category": "explicit_negative", "evidence": "There is no evidence of mass effect, midline shift, or intracranial hemorrhage."}
+{"uid": "RSNA-355_ID_682747a57b|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-356_ID_cf40c9f1aa|free", "category": "explicit_negative", "evidence": "without evidence of hemorrhage, mass effect, midline shift, or hydrocephalus"}
+{"uid": "RSNA-356_ID_cf40c9f1aa|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-357_ID_6efe302471|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-357_ID_6efe302471|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-358_ID_515ec39c66|free", "category": "explicit_negative", "evidence": "no acute intracranial hemorrhage"}
+{"uid": "RSNA-358_ID_515ec39c66|qa", "category": "positive", "evidence": "There is a focal area of hyperdensity in the right frontal lobe, which is characteristic of an acute intracerebral hemorrhage."}
+{"uid": "RSNA-359_ID_b1ba4ce57e|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-359_ID_b1ba4ce57e|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-360_ID_731983647e|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-360_ID_731983647e|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-361_ID_374ba67282|free", "category": "positive", "evidence": "This is consistent with an acute intracranial hemorrhage."}
+{"uid": "RSNA-361_ID_374ba67282|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-362_ID_31bf6f02b5|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-362_ID_31bf6f02b5|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-363_ID_4e0c759e56|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-363_ID_4e0c759e56|qa", "category": "positive", "evidence": "there is a small focal intracranial hemorrhage in the right cerebellar hemisphere"}
+{"uid": "RSNA-364_ID_eb86f9f7b5|free", "category": "positive", "evidence": "Massive right-sided intracerebral hemorrhage with significant mass effect and midline shift."}
+{"uid": "RSNA-364_ID_eb86f9f7b5|qa", "category": "positive", "evidence": "Yes, there is an intracranial hemorrhage."}
+{"uid": "RSNA-365_ID_8ddc0f1980|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-365_ID_8ddc0f1980|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-366_ID_0e3835a732|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-366_ID_0e3835a732|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}
+{"uid": "RSNA-367_ID_901119f14c|free", "category": "explicit_negative", "evidence": "There is no evidence of midline shift, mass effect, or acute intracranial hemorrhage."}
+{"uid": "RSNA-367_ID_901119f14c|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-368_ID_8424ade2cc|free", "category": "positive", "evidence": "Large right frontal and parietal intraparenchymal hematoma with significant mass effect and midline shift to the left."}
+{"uid": "RSNA-368_ID_8424ade2cc|qa", "category": "positive", "evidence": "there is evidence of a significant intracranial hemorrhage"}
+{"uid": "RSNA-369_ID_b177b5bf48|free", "category": "positive", "evidence": "Focal hyperdensity in the left temporal lobe, concerning for an acute or subacute hemorrhage."}
+{"uid": "RSNA-369_ID_b177b5bf48|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-370_ID_b339fed943|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-370_ID_b339fed943|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-371_ID_ddae8349a6|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-371_ID_ddae8349a6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-372_ID_84fded2086|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage."}
+{"uid": "RSNA-372_ID_84fded2086|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-373_ID_cbfaa4ffd6|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass lesion, or significant midline shift."}
+{"uid": "RSNA-373_ID_cbfaa4ffd6|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-374_ID_bffda89ea0|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or significant ventricular enlargement."}
+{"uid": "RSNA-374_ID_bffda89ea0|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-375_ID_8e165c1b6d|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-375_ID_8e165c1b6d|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-376_ID_9af1e437a6|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-376_ID_9af1e437a6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-377_ID_314f26d955|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-377_ID_314f26d955|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-378_ID_b7081c0d74|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-378_ID_b7081c0d74|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-379_ID_3d05d8aeaa|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-379_ID_3d05d8aeaa|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-380_ID_b968751c3e|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-380_ID_b968751c3e|qa", "category": "positive", "evidence": "This hyperdensity is consistent with a small intracranial hemorrhage."}
+{"uid": "RSNA-381_ID_839e4b5997|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-381_ID_839e4b5997|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-382_ID_c371389ec5|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-382_ID_c371389ec5|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-383_ID_e3e69d7c53|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-383_ID_e3e69d7c53|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-384_ID_bfb3bf6dc9|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-384_ID_bfb3bf6dc9|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-385_ID_dd302fb5e5|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-385_ID_dd302fb5e5|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-386_ID_8f65880e82|free", "category": "not_mentioned", "evidence": "A focal hyperdensity is noted in the left posterior parietal/occipital region."}
+{"uid": "RSNA-386_ID_8f65880e82|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-387_ID_72ffabbd28|free", "category": "uncertain", "evidence": "Differential diagnoses include an old infarct with calcification, a small hemorrhage, or a calcified lesion."}
+{"uid": "RSNA-387_ID_72ffabbd28|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-388_ID_dbfcd1f42b|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, midline shift, or parenchymal abnormality."}
+{"uid": "RSNA-388_ID_dbfcd1f42b|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-389_ID_730a00c35c|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-389_ID_730a00c35c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-390_ID_f82676b330|free", "category": "positive", "evidence": "Right intraparenchymal hemorrhage."}
+{"uid": "RSNA-390_ID_f82676b330|qa", "category": "positive", "evidence": "there is a significant intracranial hemorrhage"}
+{"uid": "RSNA-391_ID_9b050fd31f|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-391_ID_9b050fd31f|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-392_ID_8540f70aa4|free", "category": "positive", "evidence": "A focal area of hyperdensity is noted in the right frontal lobe, which is consistent with an acute intracranial hemorrhage."}
+{"uid": "RSNA-392_ID_8540f70aa4|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-393_ID_7f0eb44e47|free", "category": "positive", "evidence": "Large left frontal lobe hemorrhage with significant mass effect and midline shift to the right."}
+{"uid": "RSNA-393_ID_7f0eb44e47|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-394_ID_e7cbf80efb|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-394_ID_e7cbf80efb|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-395_ID_80d12f9734|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-395_ID_80d12f9734|qa", "category": "explicit_negative", "evidence": "there is no obvious intracranial hemorrhage"}
+{"uid": "RSNA-396_ID_7541ff60d1|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-396_ID_7541ff60d1|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "RSNA-397_ID_548766b8b3|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-397_ID_548766b8b3|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-398_ID_7c37879d36|free", "category": "positive", "evidence": "Large right frontal lobe intraparenchymal hemorrhage with mass effect."}
+{"uid": "RSNA-398_ID_7c37879d36|qa", "category": "positive", "evidence": "consistent with an acute intracranial hemorrhage"}
+{"uid": "RSNA-399_ID_4b9af3185e|free", "category": "positive", "evidence": "consistent with an acute intracranial hemorrhage"}
+{"uid": "RSNA-399_ID_4b9af3185e|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-400_ID_dbbc68c7d9|free", "category": "explicit_negative", "evidence": "No evidence of intracranial hemorrhage or mass effect is noted."}
+{"uid": "RSNA-400_ID_dbbc68c7d9|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-401_ID_62fff57742|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-401_ID_62fff57742|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-402_ID_250218fbfb|free", "category": "explicit_negative", "evidence": "no evidence of hemorrhage, mass effect, midline shift, or ventricular dilatation"}
+{"uid": "RSNA-402_ID_250218fbfb|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-403_ID_46bfd3c270|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-403_ID_46bfd3c270|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "RSNA-404_ID_f6ce98eac4|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-404_ID_f6ce98eac4|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-405_ID_ddda50fbc8|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-405_ID_ddda50fbc8|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-406_ID_0bbe4e304c|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-406_ID_0bbe4e304c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-407_ID_2dd89c0506|free", "category": "not_mentioned", "evidence": "Focal hyperdense lesions in the right cerebellum and right temporal lobe, suggestive of calcification."}
+{"uid": "RSNA-407_ID_2dd89c0506|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-408_ID_6aaf6c0b24|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-408_ID_6aaf6c0b24|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-409_ID_7f309308da|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified."}
+{"uid": "RSNA-409_ID_7f309308da|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-410_ID_5b45e3acc0|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-410_ID_5b45e3acc0|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-411_ID_ca4ef2e80b|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-411_ID_ca4ef2e80b|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-412_ID_24d1169ec6|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass lesion, or significant edema."}
+{"uid": "RSNA-412_ID_24d1169ec6|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-413_ID_d9e0375d18|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "RSNA-413_ID_d9e0375d18|qa", "category": "explicit_negative", "evidence": "there is **no intracranial hemorrhage**"}
+{"uid": "RSNA-414_ID_547bbf0698|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-414_ID_547bbf0698|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-415_ID_db2e091db2|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-415_ID_db2e091db2|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-416_ID_6d42b6a681|free", "category": "explicit_negative", "evidence": "There is no evidence of focal mass, edema, or hemorrhage."}
+{"uid": "RSNA-416_ID_6d42b6a681|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-417_ID_64f20c2dcd|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-417_ID_64f20c2dcd|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-418_ID_f642c9d2b5|free", "category": "explicit_negative", "evidence": "The remaining brain structures appear unremarkable."}
+{"uid": "RSNA-418_ID_f642c9d2b5|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-419_ID_2083bc18af|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-419_ID_2083bc18af|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-420_ID_c439e90547|free", "category": "positive", "evidence": "A focal hyperdense area is noted in the left frontal lobe, consistent with an acute intracranial hemorrhage."}
+{"uid": "RSNA-420_ID_c439e90547|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-421_ID_cbef7cf3c9|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage or extra-axial fluid collections."}
+{"uid": "RSNA-421_ID_cbef7cf3c9|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-422_ID_b7c0b568e6|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage is present."}
+{"uid": "RSNA-422_ID_b7c0b568e6|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-423_ID_193a690a03|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-423_ID_193a690a03|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage. Specifically, there are multiple small, punctate hyperdensities located in the posterior parietal and occipital regions of the brain"}
+{"uid": "RSNA-424_ID_61039cff13|free", "category": "uncertain", "evidence": "There are hyperdense foci in the left frontal and parietal regions, which may represent calcifications or chronic hemorrhage."}
+{"uid": "RSNA-424_ID_61039cff13|qa", "category": "positive", "evidence": "The head CT demonstrates an acute intracranial hemorrhage."}
+{"uid": "RSNA-425_ID_821fdcff13|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or significant infarction."}
+{"uid": "RSNA-425_ID_821fdcff13|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-426_ID_942071d568|free", "category": "uncertain", "evidence": "This finding may represent a small intracranial hemorrhage or a focal area of ischemia."}
+{"uid": "RSNA-426_ID_942071d568|qa", "category": "positive", "evidence": "the clinical judgment is that there is **intracranial hemorrhage**"}
+{"uid": "RSNA-427_ID_d16ce2ec87|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-427_ID_d16ce2ec87|qa", "category": "positive", "evidence": "there is a significant intracranial hemorrhage"}
+{"uid": "RSNA-428_ID_f7487f4153|free", "category": "positive", "evidence": "Large right-sided intracranial hemorrhage with mass effect and midline shift to the left."}
+{"uid": "RSNA-428_ID_f7487f4153|qa", "category": "positive", "evidence": "The findings are consistent with an acute intracranial hemorrhage in the right frontal lobe."}
+{"uid": "RSNA-429_ID_e465369865|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-429_ID_e465369865|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-430_ID_60ddd4f2a3|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage or mass effect."}
+{"uid": "RSNA-430_ID_60ddd4f2a3|qa", "category": "explicit_negative", "evidence": "There is no intracranial hemorrhage."}
+{"uid": "RSNA-431_ID_bac2bee472|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-431_ID_bac2bee472|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-432_ID_4498c7fca0|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-432_ID_4498c7fca0|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-433_ID_9abbed3972|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-433_ID_9abbed3972|qa", "category": "positive", "evidence": "These findings are consistent with a small acute intracranial hemorrhage."}
+{"uid": "RSNA-434_ID_78d2aa6cec|free", "category": "positive", "evidence": "Acute left parieto-occipital intraparenchymal hemorrhage"}
+{"uid": "RSNA-434_ID_78d2aa6cec|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-435_ID_9cff0ba1e6|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-435_ID_9cff0ba1e6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-436_ID_d9b2fb0584|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-436_ID_d9b2fb0584|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-437_ID_f7b676c2ab|free", "category": "positive", "evidence": "Right-sided acute intracranial hemorrhage."}
+{"uid": "RSNA-437_ID_f7b676c2ab|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-438_ID_8f939f987b|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-438_ID_8f939f987b|qa", "category": "positive", "evidence": "there is evidence of **intracranial hemorrhage**"}
+{"uid": "RSNA-439_ID_7db6aab775|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-439_ID_7db6aab775|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-440_ID_d82976ead9|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-440_ID_d82976ead9|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-441_ID_54816abb5c|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, midline shift, or focal lesions."}
+{"uid": "RSNA-441_ID_54816abb5c|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-442_ID_f6db0c7b2b|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-442_ID_f6db0c7b2b|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-443_ID_81d18e9f1a|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-443_ID_81d18e9f1a|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-444_ID_4bb750afae|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-444_ID_4bb750afae|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-445_ID_286040d398|free", "category": "uncertain", "evidence": "The differential diagnosis includes acute or subacute hemorrhage, a calcified mass, or a focal tumor."}
+{"uid": "RSNA-445_ID_286040d398|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-446_ID_9884412457|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-446_ID_9884412457|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-447_ID_4831090558|free", "category": "explicit_negative", "evidence": "No evidence of acute intracranial hemorrhage, mass effect, or edema is identified."}
+{"uid": "RSNA-447_ID_4831090558|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-448_ID_100915d8c8|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-448_ID_100915d8c8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-449_ID_706fd23941|free", "category": "explicit_negative", "evidence": "without evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-449_ID_706fd23941|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage."}
+{"uid": "RSNA-450_ID_3833ecaeb0|free", "category": "positive", "evidence": "consistent with an acute intracranial hemorrhage"}
+{"uid": "RSNA-450_ID_3833ecaeb0|qa", "category": "explicit_negative", "evidence": "there is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-451_ID_c57c380aa8|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-451_ID_c57c380aa8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-452_ID_4bedb71652|free", "category": "explicit_negative", "evidence": "No acute hemorrhage or skull fractures are identified."}
+{"uid": "RSNA-452_ID_4bedb71652|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-453_ID_5068ca626d|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-453_ID_5068ca626d|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}
+{"uid": "RSNA-454_ID_c6beeda978|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-454_ID_c6beeda978|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-455_ID_61e2e0023d|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-455_ID_61e2e0023d|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-456_ID_25aa7733b6|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-456_ID_25aa7733b6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-457_ID_feeab986c6|free", "category": "uncertain", "evidence": "Focal hyperdensities in the frontal lobes, which may represent acute hemorrhage or an acute infarct."}
+{"uid": "RSNA-457_ID_feeab986c6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-458_ID_0e4364704b|free", "category": "not_mentioned", "evidence": "No intracranial structures or brain parenchyma are visualized."}
+{"uid": "RSNA-458_ID_0e4364704b|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-459_ID_efde187adf|free", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-459_ID_efde187adf|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-460_ID_e9a9b7fc26|free", "category": "positive", "evidence": "Small focal left temporal hemorrhage."}
+{"uid": "RSNA-460_ID_e9a9b7fc26|qa", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-461_ID_c34d9ff8e2|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-461_ID_c34d9ff8e2|qa", "category": "positive", "evidence": "there is evidence of an acute intracranial hemorrhage"}
+{"uid": "RSNA-462_ID_a62498e5b8|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage or mass effect."}
+{"uid": "RSNA-462_ID_a62498e5b8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-463_ID_0279958a78|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal parenchymal abnormality."}
+{"uid": "RSNA-463_ID_0279958a78|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-464_ID_5adde9ebf1|free", "category": "uncertain", "evidence": "may represent microhemorrhages or calcifications"}
+{"uid": "RSNA-464_ID_5adde9ebf1|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-465_ID_87f8c1ba27|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-465_ID_87f8c1ba27|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}
+{"uid": "RSNA-466_ID_8916605de2|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-466_ID_8916605de2|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-467_ID_66f8577a40|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass lesion, or significant edema."}
+{"uid": "RSNA-467_ID_66f8577a40|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-468_ID_a86316f4eb|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-468_ID_a86316f4eb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-469_ID_4015b70984|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-469_ID_4015b70984|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-470_ID_8ada01081c|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-470_ID_8ada01081c|qa", "category": "positive", "evidence": "there is a clear finding of **intracranial hemorrhage**"}
+{"uid": "RSNA-471_ID_6e03335eeb|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-471_ID_6e03335eeb|qa", "category": "explicit_negative", "evidence": "No intracranial hemorrhage is identified on this imaging."}
+{"uid": "RSNA-472_ID_23a3c58a7d|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage or mass effect."}
+{"uid": "RSNA-472_ID_23a3c58a7d|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-473_ID_3ee039ec29|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-473_ID_3ee039ec29|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-474_ID_acd34fec8d|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-474_ID_acd34fec8d|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-475_ID_f636a0c0ee|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-475_ID_f636a0c0ee|qa", "category": "explicit_negative", "evidence": "there is no evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-476_ID_5d7f2ef8e3|free", "category": "explicit_negative", "evidence": "without evidence of hemorrhage, mass effect, or midline shift"}
+{"uid": "RSNA-476_ID_5d7f2ef8e3|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-477_ID_4d3eb7b642|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage or mass effect."}
+{"uid": "RSNA-477_ID_4d3eb7b642|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-478_ID_457dd24b64|free", "category": "uncertain", "evidence": "may represent hemorrhage or a mass lesion"}
+{"uid": "RSNA-478_ID_457dd24b64|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-479_ID_42a07500ac|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-479_ID_42a07500ac|qa", "category": "positive", "evidence": "there is evidence of an **intracranial hemorrhage**"}
+{"uid": "RSNA-480_ID_5b63171137|free", "category": "explicit_negative", "evidence": "No acute intracranial hemorrhage is identified."}
+{"uid": "RSNA-480_ID_5b63171137|qa", "category": "explicit_negative", "evidence": "no clear evidence of intracranial hemorrhage"}
+{"uid": "RSNA-481_ID_c44f75c028|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-481_ID_c44f75c028|qa", "category": "positive", "evidence": "there is evidence of an intracranial hemorrhage"}
+{"uid": "RSNA-482_ID_b46f80f629|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or significant edema."}
+{"uid": "RSNA-482_ID_b46f80f629|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-483_ID_c844fd09e1|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesions."}
+{"uid": "RSNA-483_ID_c844fd09e1|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-484_ID_8beebbf7cd|free", "category": "uncertain", "evidence": "likely representing an acute intracranial hemorrhage or a brain abscess"}
+{"uid": "RSNA-484_ID_8beebbf7cd|qa", "category": "positive", "evidence": "there is **intracranial hemorrhage**"}
+{"uid": "RSNA-485_ID_4019073974|free", "category": "explicit_negative", "evidence": "There is no evidence of hemorrhage or pneumocephalus."}
+{"uid": "RSNA-485_ID_4019073974|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-486_ID_b4963e883a|free", "category": "positive", "evidence": "Acute right-sided intracranial hemorrhage with mass effect."}
+{"uid": "RSNA-486_ID_b4963e883a|qa", "category": "positive", "evidence": "there is evidence of intracranial hemorrhage"}
+{"uid": "RSNA-487_ID_9fc80099b6|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, midline shift, or significant parenchymal edema."}
+{"uid": "RSNA-487_ID_9fc80099b6|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-488_ID_69d36bf769|free", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-488_ID_69d36bf769|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-489_ID_427b41a090|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage or mass effect."}
+{"uid": "RSNA-489_ID_427b41a090|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-490_ID_2ab03b40c8|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage, mass effect, or midline shift."}
+{"uid": "RSNA-490_ID_2ab03b40c8|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-491_ID_e36664704a|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-491_ID_e36664704a|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-492_ID_af8eb9bb71|free", "category": "not_mentioned", "evidence": ""}
+{"uid": "RSNA-492_ID_af8eb9bb71|qa", "category": "explicit_negative", "evidence": "there is no clear evidence of intracranial hemorrhage"}
+{"uid": "RSNA-493_ID_c689fa8b00|free", "category": "uncertain", "evidence": "Differential diagnosis includes acute hemorrhage or a high-grade glioma."}
+{"uid": "RSNA-493_ID_c689fa8b00|qa", "category": "positive", "evidence": "there is a large area of intracranial hemorrhage"}
+{"uid": "RSNA-494_ID_b51312a728|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesions."}
+{"uid": "RSNA-494_ID_b51312a728|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-495_ID_685122c4b1|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage."}
+{"uid": "RSNA-495_ID_685122c4b1|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-496_ID_a895fcbd88|free", "category": "positive", "evidence": "consistent with an acute or subacute intracranial hemorrhage"}
+{"uid": "RSNA-496_ID_a895fcbd88|qa", "category": "explicit_negative", "evidence": "there is no evidence of significant intracranial hemorrhage"}
+{"uid": "RSNA-497_ID_51b14f7703|free", "category": "not_mentioned", "evidence": "Hyperdense lesion in the right frontal lobe, likely representing calcification."}
+{"uid": "RSNA-497_ID_51b14f7703|qa", "category": "explicit_negative", "evidence": "no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-498_ID_87888de7cb|free", "category": "explicit_negative", "evidence": "There is no evidence of intracranial hemorrhage, mass effect, or focal lesion."}
+{"uid": "RSNA-498_ID_87888de7cb|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-499_ID_7f29ffa540|free", "category": "explicit_negative", "evidence": "No intracranial hemorrhage, mass, or significant edema is identified."}
+{"uid": "RSNA-499_ID_7f29ffa540|qa", "category": "explicit_negative", "evidence": "no evidence of intracranial hemorrhage"}
+{"uid": "RSNA-500_ID_984af91188|free", "category": "explicit_negative", "evidence": "There is no evidence of acute intracranial hemorrhage"}
+{"uid": "RSNA-500_ID_984af91188|qa", "category": "explicit_negative", "evidence": "there is no evidence of intracranial hemorrhage"}
