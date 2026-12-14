@@ -1,6 +1,6 @@
 """Pure-PyTorch compatibility shim for flash_attn & outlines used by NeuroVFM.
 
-Allows loading and running mlinslab/neurovfm-llm on PyTorch 2.14+cu130 (e.g., GB10)
+Allows loading and running mlinslab/neurovfm-llm on recent PyTorch builds
 without compiling custom flash_attn CUDA extensions, while preserving exact state_dict
 keys and numerical semantics (FP32 residual accumulation + tanh-approximate GELU +
 variable-length scaled dot-product attention).
