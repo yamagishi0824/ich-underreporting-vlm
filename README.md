@@ -50,13 +50,15 @@ The radiologist labels were created by the authors for this study and are provid
 
 ## Citation
 
-Yamagishi Y, Okamoto N, Kikuchi T, Hanaoka S, Yoshikawa T, Abe O. Underreporting bias in medical vision-language models when reporting intracranial hemorrhage on head CT. Preprint (arXiv identifier to be added). 2026.
+Yamagishi Y, Okamoto N, Kikuchi T, Hanaoka S, Yoshikawa T, Abe O. Underreporting bias in medical vision-language models when reporting intracranial hemorrhage on head CT. arXiv:2612.26134. 2026. https://doi.org/10.48550/arXiv.2612.26134
 
 ```bibtex
 @misc{yamagishi2026underreporting,
   title  = {Underreporting Bias in Medical Vision-Language Models When Reporting Intracranial Hemorrhage on Head {CT}},
   author = {Yamagishi, Yosuke and Okamoto, Nanami and Kikuchi, Tomohiro and Hanaoka, Shouhei and Yoshikawa, Takeharu and Abe, Osamu},
   year   = {2026},
-  note   = {Preprint; arXiv identifier to be added}
+  eprint = {2612.26134},
+  archivePrefix = {arXiv},
+  doi    = {10.48550/arXiv.2612.26134}
 }
 ```
